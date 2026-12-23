@@ -15,7 +15,6 @@ export default function Home() {
     <>
       <Navbar />
 
-      {/* ---------------- HERO ---------------- */}
       <section className="hero">
         <div className="container">
           <div className="hero__inner">
@@ -61,7 +60,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---------------- ABOUT / BRAND FOUNDATION ---------------- */}
       <section id="about" className="section">
         <div className="container split">
           <div className="section-head" style={{ marginBottom: 0 }}>
@@ -79,6 +77,11 @@ export default function Home() {
                   {v}
                 </span>
               ))}
+            </div>
+            <div style={{ marginTop: 18 }}>
+              <Link href="/about" className="btn btn--outline">
+                Read more about the institution
+              </Link>
             </div>
           </div>
 
@@ -117,7 +120,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---------------- DIVISIONS ---------------- */}
       <section id="divisions" className="section section--light">
         <div className="container">
           <div className="section-head">
@@ -128,17 +130,15 @@ export default function Home() {
             <p className="lede">
               Final division names as submitted for trademark search, each led
               by a director accountable for its results and service standard.
+              Open any division to see its sources of money, full service
+              portfolio, roles and market opportunities.
             </p>
           </div>
 
           <div className="grid grid--3">
             {divisions.map((d) => (
               <article key={d.slug} id={d.slug} className="card">
-                <DivisionLogo
-                  src={d.logo}
-                  alt={d.name}
-                  number={d.number}
-                />
+                <DivisionLogo src={d.logo} alt={d.name} number={d.number} />
                 <span className="card__num">{d.number}</span>
                 <h3 className="card__title">{d.name}</h3>
                 {d.promise && <p className="card__promise">“{d.promise}”</p>}
@@ -163,13 +163,22 @@ export default function Home() {
                     <div className="card__director-role">Director</div>
                   </div>
                 </div>
+
+                <div style={{ marginTop: 12 }}>
+                  <Link
+                    href={`/divisions/${d.slug}`}
+                    className="btn btn--outline"
+                    style={{ padding: "10px 18px", fontSize: "0.85rem" }}
+                  >
+                    Open division page →
+                  </Link>
+                </div>
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ---------------- PILLARS 10 · 11 · 12 ---------------- */}
       <section id="pillars" className="section section--burgundy">
         <div className="container">
           <div className="section-head">
@@ -228,10 +237,15 @@ export default function Home() {
               </article>
             ))}
           </div>
+
+          <div style={{ marginTop: 28 }}>
+            <Link href="/services" className="btn btn--gold">
+              View all services &amp; pillars
+            </Link>
+          </div>
         </div>
       </section>
 
-      {/* ---------------- LEADERSHIP ---------------- */}
       <section id="leadership" className="section">
         <div className="container">
           <div className="section-head">
@@ -271,40 +285,15 @@ export default function Home() {
               </div>
             ))}
           </div>
-        </div>
-      </section>
 
-      {/* ---------------- PARTNERS ---------------- */}
-      <section className="section section--light">
-        <div className="container">
-          <div className="section-head">
-            <span className="eyebrow">Partnerships</span>
-            <h2 className="h2">We deliver through institutions.</h2>
-            <p className="lede">
-              Hospitals, airlines, schools, universities, counties, insurers and
-              donors — our partnerships are documented, reviewed and renewed on
-              performance.
-            </p>
-          </div>
-
-          <div className="logos">
-            {[
-              "Hospital networks",
-              "Aviation & assistance",
-              "Universities & schools",
-              "County programmes",
-              "Insurance partners",
-              "Development partners",
-            ].map((name) => (
-              <div className="logo-box" key={name}>
-                {name}
-              </div>
-            ))}
+          <div style={{ marginTop: 28 }}>
+            <Link href="/leadership" className="btn btn--outline">
+              View full leadership page →
+            </Link>
           </div>
         </div>
       </section>
 
-      {/* ---------------- CONTACT ---------------- */}
       <section id="contact" className="section section--light">
         <div className="container split">
           <div>
@@ -341,12 +330,7 @@ export default function Home() {
               <label className="label" htmlFor="name">
                 Full name
               </label>
-              <input
-                id="name"
-                name="name"
-                className="input"
-                placeholder="Your name"
-              />
+              <input id="name" name="name" className="input" placeholder="Your name" />
             </div>
 
             <div className="field">

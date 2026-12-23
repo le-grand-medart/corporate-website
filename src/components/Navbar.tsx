@@ -44,9 +44,7 @@ export default function Navbar() {
                 <span className="brand__mark">LG</span>
                 <span>
                   <span className="brand__name">LE GRAND MEDART</span>
-                  <span className="brand__tag">
-                    Care · Excellence · Innovation
-                  </span>
+                  <span className="brand__tag">Care · Excellence · Innovation</span>
                 </span>
               </>
             )}
@@ -68,7 +66,7 @@ export default function Navbar() {
                   {divisions.map((d) => (
                     <Link
                       key={d.slug}
-                      href={`/#${d.slug}`}
+                      href={`/divisions/${d.slug}`}
                       className="dropdown__link"
                     >
                       <span className="dropdown__num">{d.number}</span>
@@ -79,19 +77,19 @@ export default function Navbar() {
               </li>
 
               <li className="nav__item">
-                <Link className="nav__link" href="/#about">
+                <Link className="nav__link" href="/about">
                   About
                 </Link>
               </li>
 
               <li className="nav__item">
-                <Link className="nav__link" href="/#pillars">
-                  Pillars 10·11·12
+                <Link className="nav__link" href="/services">
+                  Services
                 </Link>
               </li>
 
               <li className="nav__item">
-                <Link className="nav__link" href="/#leadership">
+                <Link className="nav__link" href="/leadership">
                   Leadership
                 </Link>
               </li>
@@ -131,7 +129,7 @@ export default function Navbar() {
           {divisions.map((d) => (
             <Link
               key={d.slug}
-              href={`/#${d.slug}`}
+              href={`/divisions/${d.slug}`}
               className="dropdown__link"
               onClick={() => setOpen(false)}
             >
@@ -142,9 +140,9 @@ export default function Navbar() {
         </details>
 
         {[
-          { href: "/#about", label: "About" },
-          { href: "/#pillars", label: "Pillars 10·11·12" },
-          { href: "/#leadership", label: "Leadership" },
+          { href: "/about", label: "About" },
+          { href: "/services", label: "Services & Pillars" },
+          { href: "/leadership", label: "Leadership" },
           { href: "/#contact", label: "Contact" },
         ].map((l) => (
           <Link

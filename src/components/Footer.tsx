@@ -34,7 +34,7 @@ export default function Footer() {
             <ul>
               {divisions.slice(0, 5).map((d) => (
                 <li key={d.slug}>
-                  <Link href={`/#${d.slug}`}>{d.name}</Link>
+                  <Link href={`/divisions/${d.slug}`}>{d.name}</Link>
                 </li>
               ))}
             </ul>
@@ -45,7 +45,7 @@ export default function Footer() {
             <ul>
               {divisions.slice(5).map((d) => (
                 <li key={d.slug}>
-                  <Link href={`/#${d.slug}`}>{d.name}</Link>
+                  <Link href={`/divisions/${d.slug}`}>{d.name}</Link>
                 </li>
               ))}
             </ul>
@@ -55,13 +55,13 @@ export default function Footer() {
             <h4>Institution</h4>
             <ul>
               <li>
-                <Link href="/#about">About &amp; Values</Link>
+                <Link href="/about">About &amp; Brand</Link>
               </li>
               <li>
-                <Link href="/#pillars">Pillars 10 · 11 · 12</Link>
+                <Link href="/services">Services &amp; Pillars</Link>
               </li>
               <li>
-                <Link href="/#leadership">Leadership</Link>
+                <Link href="/leadership">Leadership</Link>
               </li>
               <li>
                 <Link href="/#contact">Contact</Link>

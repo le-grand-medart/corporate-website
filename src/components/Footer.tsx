@@ -10,13 +10,13 @@ export default function Footer() {
         <div className="footer__grid">
           <div>
             <p className="footer__brand-name">LE GRAND MEDART</p>
-            <p style={{ marginTop: 14, fontSize: "0.9rem", maxWidth: "40ch" }}>
+            <p style={{ marginTop: 12, fontSize: "0.88rem", maxWidth: "40ch" }}>
               {brand.motto}
             </p>
             <p
               style={{
-                marginTop: 14,
-                fontSize: "0.76rem",
+                marginTop: 12,
+                fontSize: "0.74rem",
                 letterSpacing: "0.14em",
                 color: "#C9A227",
                 fontWeight: 700,
@@ -24,7 +24,7 @@ export default function Footer() {
             >
               {brand.identityLine}
             </p>
-            <p style={{ marginTop: 14, fontSize: "0.82rem" }}>
+            <p style={{ marginTop: 12, fontSize: "0.8rem" }}>
               {brand.location} · {brand.website}
             </p>
           </div>
@@ -52,19 +52,37 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4>Institution</h4>
+            <h4>Corporate &amp; Legal</h4>
             <ul>
               <li>
-                <Link href="/about">About &amp; Brand</Link>
+                <Link href="/about">About Us</Link>
               </li>
               <li>
-                <Link href="/services">Services &amp; Pillars</Link>
+                <Link href="/services">Services &amp; Solutions</Link>
               </li>
               <li>
-                <Link href="/leadership">Leadership</Link>
+                <Link href="/projects">Projects &amp; Initiatives</Link>
               </li>
               <li>
-                <Link href="/#contact">Contact</Link>
+                <Link href="/leadership">Leadership &amp; Governance</Link>
+              </li>
+              <li>
+                <Link href="/careers">Careers</Link>
+              </li>
+              <li>
+                <Link href="/contact">Contact Us</Link>
+              </li>
+              <li>
+                <Link href="/legal/privacy-policy">Privacy Policy</Link>
+              </li>
+              <li>
+                <Link href="/legal/terms">Terms &amp; Conditions</Link>
+              </li>
+              <li>
+                <Link href="/legal/data-protection">Data Protection</Link>
+              </li>
+              <li>
+                <Link href="/legal/sitemap">Global Sitemap</Link>
               </li>
             </ul>
           </div>

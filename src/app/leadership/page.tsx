@@ -7,7 +7,7 @@ import LeaderAvatar from "@/components/LeaderAvatar";
 import { leadership } from "@/data/site";
 
 export const metadata = {
-  title: "Leadership | LE GRAND MEDART",
+  title: "Leadership & Governance | LE GRAND MEDART",
   description:
     "Pillar 11 leadership of LE GRAND MEDART — Managing Director & CEO Regan Chisienya Mmasi and the founding partnering directors.",
 };
@@ -25,15 +25,14 @@ export default function LeadershipPage() {
           <div className="breadcrumb">
             <Link href="/">Home</Link>
             <span>/</span>
-            <span>Leadership</span>
+            <span>Leadership &amp; Governance</span>
           </div>
-          <span className="eyebrow">Pillar 11 · Leadership</span>
-          <h1>Led by the MD &amp; founding partnering directors.</h1>
-          <p className="lede" style={{ marginTop: 14 }}>
+          <span className="eyebrow">Pillar 11 · Leadership &amp; Governance</span>
+          <h1>Board &amp; executive leadership.</h1>
+          <p className="lede" style={{ marginTop: 12 }}>
             LE GRAND MEDART is led by its Managing Director &amp; CEO, Regan
-            Chisienya Mmasi, together with the founding partnering directors.
-            Each divisional director reports weekly to the Managing Director
-            &amp; CEO on results, safety, licences and money.
+            Chisienya Mmasi, together with the founding partnering directors
+            overseeing the ten divisions and their branches.
           </p>
         </div>
       </section>
@@ -54,9 +53,11 @@ export default function LeadershipPage() {
             </div>
           </div>
 
-          <div className="section-head" style={{ marginTop: 40 }}>
-            <span className="eyebrow">Founding partnering directors</span>
-            <h2 className="h2">Group directors &amp; divisional leadership.</h2>
+          <div className="section-head" style={{ marginTop: 36 }}>
+            <span className="eyebrow">Founding Partnering Directors</span>
+            <h2 className="h2">
+              Group directors &amp; divisional leadership.
+            </h2>
           </div>
 
           <div className="grid grid--2">
@@ -71,8 +72,8 @@ export default function LeadershipPage() {
             ))}
           </div>
 
-          <div style={{ marginTop: 32 }}>
-            <Link href="/#contact" className="btn btn--gold">
+          <div style={{ marginTop: 28 }}>
+            <Link href="/contact" className="btn btn--gold">
               Contact the leadership office
             </Link>
           </div>

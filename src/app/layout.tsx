@@ -17,15 +17,18 @@ export const metadata: Metadata = {
     template: "%s | LE GRAND MEDART",
   },
   description:
-    "LE GRAND MEDART is a Kenyan multidisciplinary institution of ten divisions and twelve pillars — where compassionate care and service excellence meet innovation and creativity for a sustainable future.",
+    "LE GRAND MEDART LTD is a Kenyan multidisciplinary institution of ten divisions and twelve pillars — where compassionate care and service excellence meet innovation and creativity for a sustainable future.",
   keywords: [
     "LE GRAND MEDART",
     "Le Grand Healthcare",
     "Français Connect Kenya",
+    "Le Grand Corporate Wellness",
+    "Le Grand Institute of Medical & Professional Excellence",
+    "Le Grand Aeromedical International",
+    "Mosaic Networks",
     "Le Grand Finance",
     "Le Grand Artemis",
     "Le Grand Global Health Assurance",
-    "Nairobi institution",
   ],
   openGraph: {
     title: "LE GRAND MEDART | One Institution. Ten Divisions. One Greater Impact.",

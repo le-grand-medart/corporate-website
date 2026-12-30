@@ -41,42 +41,12 @@ export const teamPhoto = (slug: string) => `/images/team/${slug}.jpg`;
 export const divisionLogo = (slug: string) => `/images/logos/divisions/${slug}.png`;
 
 export const palette = [
-  {
-    name: "Burgundy",
-    hex: "#800020",
-    role: "Primary, dominant",
-    use: "Cover bands, main headings, table headers, motto and identity lines",
-  },
-  {
-    name: "Gold",
-    hex: "#C9A227",
-    role: "Signature accent",
-    use: "Rules and dividers, highlights, cover details, emblem accents",
-  },
-  {
-    name: "Royal Blue",
-    hex: "#1F4E9C",
-    role: "Secondary",
-    use: "Sub-headings, directory labels, links, Divisions 4 and 6 accents",
-  },
-  {
-    name: "Jungle Green",
-    hex: "#2E7D4F",
-    role: "Secondary",
-    use: "ART statements, growth and sustainability content, Divisions 9 and 10 accents",
-  },
-  {
-    name: "White",
-    hex: "#FFFFFF",
-    role: "Support, background",
-    use: "Page background, reversed text on burgundy, breathing space",
-  },
-  {
-    name: "Black",
-    hex: "#111111",
-    role: "Support, text",
-    use: "Body text and tables; never a large background block",
-  },
+  { name: "Burgundy", hex: "#800020", role: "Primary, dominant", use: "Cover bands, main headings, table headers, motto and identity lines" },
+  { name: "Gold", hex: "#C9A227", role: "Signature accent", use: "Rules and dividers, highlights, cover details, emblem accents" },
+  { name: "Royal Blue", hex: "#1F4E9C", role: "Secondary", use: "Sub-headings, directory labels, links, Divisions 4 and 6 accents" },
+  { name: "Jungle Green", hex: "#2E7D4F", role: "Secondary", use: "ART statements, growth and sustainability content, Divisions 9 and 10 accents" },
+  { name: "White", hex: "#FFFFFF", role: "Support, background", use: "Page background, reversed text on burgundy, breathing space" },
+  { name: "Black", hex: "#111111", role: "Support, text", use: "Body text and tables; never a large background block" },
 ];
 
 export type IncomeRow = { stream: string; how: string; basis: string; payer: string };
@@ -130,10 +100,9 @@ export const divisions: Division[] = [
     name: "Le Grand Healthcare",
     accent: "#800020",
     badgeBg: "#f9ecef",
-    lead: "Onesmus",
-    leadRole:
-      "Director, Le Grand Healthcare & Aeromedical International · Group Director, Technology, Systems & Innovation",
-    leadPhoto: teamPhoto("onesmus"),
+    lead: "Director, Le Grand Healthcare",
+    leadRole: "Group Director, Technology, Systems & Innovation · Director, Le Grand Healthcare & Aeromedical International",
+    leadPhoto: "",
     logo: divisionLogo("healthcare"),
     promise: "Care That Makes Sense.",
     focus: "Healthcare delivery and medical services",
@@ -152,10 +121,8 @@ export const divisions: Division[] = [
       "Expand telemedicine, electronic records and digital health access.",
       "Build community preventive, screening and health education programmes.",
     ],
-    vision:
-      "Quality care that makes sense to every patient and reaches communities beyond the clinic walls.",
-    mission:
-      "To apply clinical knowledge within approved standards and improve health outcomes through accessible, dignified care.",
+    vision: "Quality care that makes sense to every patient and reaches communities beyond the clinic walls.",
+    mission: "To apply clinical knowledge within approved standards and improve health outcomes through accessible, dignified care.",
     tags: ["Outpatient", "Home care", "Telemedicine", "Pharmacy"],
     activities: [
       "Outpatient consultations and diagnostics",
@@ -247,10 +214,9 @@ export const divisions: Division[] = [
     name: "Français Connect Kenya",
     accent: "#1F4E9C",
     badgeBg: "#edf2fb",
-    lead: "Pajero",
-    leadRole:
-      "Director, Français Connect Kenya · Group Director, Executive Office & Brand Coordination",
-    leadPhoto: teamPhoto("pajero"),
+    lead: "Director, Français Connect Kenya",
+    leadRole: "Group Director, Executive Office & Brand Coordination",
+    leadPhoto: "",
     logo: divisionLogo("francais-connect"),
     promise: "Come for the coffee. Discover the French. Stay for the experience.",
     focus: "French language, education and cultural exchange",
@@ -269,10 +235,8 @@ export const divisions: Division[] = [
       "Offer certified translation and interpretation services.",
       "Host cultural immersion, conversation clubs and Le Petit Café events.",
     ],
-    vision:
-      "Making French language and Francophone culture a practical gateway for careers, education and travel.",
-    mission:
-      "To teach to recognised standards, connect cultures and create real-world opportunities for learners.",
+    vision: "Making French language and Francophone culture a practical gateway for careers, education and travel.",
+    mission: "To teach to recognised standards, connect cultures and create real-world opportunities for learners.",
     tags: ["Language training", "DELF / DALF", "Translation", "Le Petit Café"],
     activities: [
       "French language training and corporate courses",
@@ -364,10 +328,9 @@ export const divisions: Division[] = [
     name: "Le Grand Corporate Wellness",
     accent: "#2E7D4F",
     badgeBg: "#ebf6f0",
-    lead: "Slash / Churchill",
-    leadRole:
-      "Director, Corporate Wellness & Institute of Medical & Professional Excellence · Group Director, Business Development & Partnerships",
-    leadPhoto: teamPhoto("slash-churchill"),
+    lead: "Director, Corporate Wellness & Institute",
+    leadRole: "Group Director, Business Development & Partnerships",
+    leadPhoto: "",
     logo: divisionLogo("corporate-wellness"),
     focus: "Occupational health and corporate wellness solutions",
     art: {
@@ -386,8 +349,7 @@ export const divisions: Division[] = [
       "Advise employers on occupational health compliance and emergency preparedness.",
     ],
     vision: "Healthier, safer and more productive workplaces across Kenya and the region.",
-    mission:
-      "To apply occupational health knowledge and practical workplace programmes that reduce illness and injury.",
+    mission: "To apply occupational health knowledge and practical workplace programmes that reduce illness and injury.",
     tags: ["Occupational health", "Assessments", "First aid", "Wellness"],
     activities: [
       "Employee medical assessments and screening",
@@ -449,10 +411,9 @@ export const divisions: Division[] = [
     name: "Le Grand Institute of Medical & Professional Excellence",
     accent: "#1F4E9C",
     badgeBg: "#edf2fb",
-    lead: "Slash / Churchill",
-    leadRole:
-      "Director, Corporate Wellness & Institute of Medical & Professional Excellence · Group Director, Business Development & Partnerships",
-    leadPhoto: teamPhoto("slash-churchill"),
+    lead: "Director, Institute of Medical & Professional Excellence",
+    leadRole: "Group Director, Business Development & Partnerships",
+    leadPhoto: "",
     logo: divisionLogo("institute"),
     focus: "Medical education and professional development",
     art: {
@@ -470,10 +431,8 @@ export const divisions: Division[] = [
       "Partner with hospitals, schools and employers for in-service training.",
       "Expand digital learning and aviation medicine training.",
     ],
-    vision:
-      "A centre of professional excellence equipping health and workplace teams with verified competence.",
-    mission:
-      "To turn knowledge into credible, recognised capability through structured education and assessment.",
+    vision: "A centre of professional excellence equipping health and workplace teams with verified competence.",
+    mission: "To turn knowledge into credible, recognised capability through structured education and assessment.",
     tags: ["Medical education", "CPD", "Accreditation", "Certification"],
     activities: [
       "Clinical short courses and CPD modules",
@@ -530,10 +489,9 @@ export const divisions: Division[] = [
     name: "Le Grand Aeromedical International",
     accent: "#1F4E9C",
     badgeBg: "#edf2fb",
-    lead: "Onesmus",
-    leadRole:
-      "Director, Le Grand Healthcare & Aeromedical International · Group Director, Technology, Systems & Innovation",
-    leadPhoto: teamPhoto("onesmus"),
+    lead: "Director, Aeromedical International",
+    leadRole: "Group Director, Technology, Systems & Innovation · Director, Le Grand Healthcare & Aeromedical International",
+    leadPhoto: "",
     logo: divisionLogo("aeromedical"),
     focus: "International patient transfers and aviation medicine",
     art: {
@@ -552,8 +510,7 @@ export const divisions: Division[] = [
       "Build durable airline, hospital and assistance company partnerships.",
     ],
     vision: "Making international care safer, smoother and reachable for patients across borders.",
-    mission:
-      "To apply clinical knowledge and aviation coordination standards to patient mobility.",
+    mission: "To apply clinical knowledge and aviation coordination standards to patient mobility.",
     tags: ["Air ambulance", "Escort", "Transfer coordination"],
     activities: [
       "International transfer coordination",
@@ -601,9 +558,9 @@ export const divisions: Division[] = [
     name: "Mosaic Networks",
     accent: "#2E7D4F",
     badgeBg: "#ebf6f0",
-    lead: "Rennick",
-    leadRole: "Director, Mosaic Networks · Assistant Group Operations Lead",
-    leadPhoto: teamPhoto("rennick"),
+    lead: "Director, Mosaic Networks",
+    leadRole: "Assistant Group Operations Lead",
+    leadPhoto: "",
     logo: divisionLogo("mosaic-networks"),
     focus: "Professional networking, enterprise and business development",
     art: {
@@ -621,10 +578,8 @@ export const divisions: Division[] = [
       "Operate a transparent marketplace with disclosed commissions.",
       "Deliver practical cyber awareness training.",
     ],
-    vision:
-      "A trusted professional community connecting people to real work and business opportunities.",
-    mission:
-      "To sustain a lawful, transparent and commercially viable professional network.",
+    vision: "A trusted professional community connecting people to real work and business opportunities.",
+    mission: "To sustain a lawful, transparent and commercially viable professional network.",
     tags: ["Professional network", "Membership", "Marketplace", "Cyber training"],
     activities: [
       "Member onboarding and professional community events",
@@ -673,10 +628,9 @@ export const divisions: Division[] = [
     name: "Le Grand Finance",
     accent: "#C9A227",
     badgeBg: "#fbf6e8",
-    lead: "Peter",
-    leadRole:
-      "Director, Le Grand Finance · Group Director, Projects, Operations & Administration",
-    leadPhoto: teamPhoto("peter"),
+    lead: "Director, Le Grand Finance",
+    leadRole: "Group Director, Projects, Operations & Administration",
+    leadPhoto: "",
     logo: divisionLogo("finance"),
     focus: "Financial inclusion and enterprise financing",
     art: {
@@ -693,10 +647,8 @@ export const divisions: Division[] = [
       "Deliver practical financial literacy and enterprise readiness programmes.",
       "Link borrowers and enterprises to licensed insurance and finance partners.",
     ],
-    vision:
-      "Responsible enterprise finance that turns small businesses into sustainable employers.",
-    mission:
-      "To grow enterprise finance within the regulatory framework while protecting client funds and trust.",
+    vision: "Responsible enterprise finance that turns small businesses into sustainable employers.",
+    mission: "To grow enterprise finance within the regulatory framework while protecting client funds and trust.",
     tags: ["Enterprise finance", "Financial literacy", "Insurance linkage"],
     activities: [
       "Enterprise loan assessment and disbursement",
@@ -743,10 +695,9 @@ export const divisions: Division[] = [
     shortName: "Includes Le Grand Studios",
     accent: "#800020",
     badgeBg: "#f9ecef",
-    lead: "Vinny",
-    leadRole:
-      "Director, Le Grand Artemis · Group Director, Creative Media, Communications & Brand",
-    leadPhoto: teamPhoto("vinny"),
+    lead: "Director, Le Grand Artemis",
+    leadRole: "Group Director, Creative Media, Communications & Brand",
+    leadPhoto: "",
     logo: divisionLogo("artemis"),
     focus: "Arts, culture, creative industries and entertainment",
     art: {
@@ -763,10 +714,8 @@ export const divisions: Division[] = [
       "Grow Le Grand Studios for commissioned media and production.",
       "Manage sponsorships, cultural partnerships and commissioned productions.",
     ],
-    vision:
-      "Building cultural pride and creative careers through public arts and Le Grand Studios.",
-    mission:
-      "To apply creative arts to public life with respect for performers, rights and audiences.",
+    vision: "Building cultural pride and creative careers through public arts and Le Grand Studios.",
+    mission: "To apply creative arts to public life with respect for performers, rights and audiences.",
     tags: ["Productions", "Le Grand Studios", "Festivals", "Sponsorship"],
     activities: [
       "Stage, music and cultural productions",
@@ -813,9 +762,9 @@ export const divisions: Division[] = [
     name: "Le Grand Regional Humanitarian Action Hub",
     accent: "#2E7D4F",
     badgeBg: "#ebf6f0",
-    lead: "Batoulie",
+    lead: "Director in charge, Division 9",
     leadRole: "Group Director of Finance · Director in charge of Divisions 9 & 10",
-    leadPhoto: teamPhoto("batoulie"),
+    leadPhoto: "",
     logo: divisionLogo("humanitarian-hub"),
     focus: "Humanitarian assistance and community development",
     art: {
@@ -832,8 +781,7 @@ export const divisions: Division[] = [
       "Deliver community connectivity and charitable field programmes.",
       "Ring-fence donor and restricted public-benefit funds.",
     ],
-    vision:
-      "Resilient communities built through accountable humanitarian action and productive enterprise.",
+    vision: "Resilient communities built through accountable humanitarian action and productive enterprise.",
     mission: "To apply field delivery and development finance to real community need.",
     tags: ["Humanitarian action", "Agribusiness", "Community development"],
     activities: [
@@ -883,9 +831,9 @@ export const divisions: Division[] = [
     name: "Le Grand Global Sustainable Development Hub",
     accent: "#1F4E9C",
     badgeBg: "#edf2fb",
-    lead: "Batoulie",
+    lead: "Director in charge, Division 10",
     leadRole: "Group Director of Finance · Director in charge of Divisions 9 & 10",
-    leadPhoto: teamPhoto("batoulie"),
+    leadPhoto: "",
     logo: divisionLogo("sustainable-development"),
     focus: "Global sustainability, public health and international development",
     art: {
@@ -903,8 +851,7 @@ export const divisions: Division[] = [
       "Provide monitoring, evaluation and impact reporting.",
     ],
     vision: "Lasting health and development outcomes for communities and institutions.",
-    mission:
-      "To apply evidence and compliant programme delivery to population health and sustainability.",
+    mission: "To apply evidence and compliant programme delivery to population health and sustainability.",
     tags: ["Public health", "Sustainability", "Donor programmes", "Evaluation"],
     activities: [
       "Public health programme delivery",
@@ -950,66 +897,55 @@ export const divisions: Division[] = [
 
 export type Leader = { name: string; role: string; photo: string; note?: string };
 
+// Roles only — no personal names
 export const leadership: Leader[] = [
   {
-    name: "Regan Chisienya Mmasi",
-    role: "Managing Director & CEO (Pillar 11) · Personal brand: LE GRAND G",
-    photo: teamPhoto("regan"),
-    note: "Chairs the board and oversees the institution as a whole: all ten divisions, the parent company and Pillar 12. Each divisional director reports weekly to the Managing Director & CEO on results, safety, licences and money.",
+    name: "Managing Director & CEO (Pillar 11)",
+    role: "Chairs the board and oversees the institution as a whole: all ten divisions, the parent company and Pillar 12.",
+    note: "Each divisional director reports weekly to the Managing Director & CEO on results, safety, licences and money.",
+    photo: "",
   },
   {
-    name: "Batoulie",
-    role: "Founding Partnering Director: Finance · Group Director of Finance · Director in charge of Divisions 9 & 10",
-    photo: teamPhoto("batoulie"),
+    name: "Founding Partnering Director — Finance",
+    role: "Group Director of Finance · Director in charge of Divisions 9 & 10",
+    photo: "",
   },
   {
-    name: "Peter",
-    role: "Founding Partnering Director: Projects & Operations · Group Director, Projects, Operations & Administration · Director, Le Grand Finance",
-    photo: teamPhoto("peter"),
+    name: "Founding Partnering Director — Projects & Operations",
+    role: "Group Director, Projects, Operations & Administration · Director, Le Grand Finance",
+    photo: "",
   },
   {
-    name: "Vinny",
-    role: "Founding Partnering Director: Creative & Brand · Group Director, Creative Media, Communications & Brand · Director, Le Grand Artemis (including Le Grand Studios)",
-    photo: teamPhoto("vinny"),
+    name: "Founding Partnering Director — Creative & Brand",
+    role: "Group Director, Creative Media, Communications & Brand · Director, Le Grand Artemis (including Le Grand Studios)",
+    photo: "",
   },
   {
-    name: "Slash / Churchill",
-    role: "Founding Partnering Director: Business & Corporate · Group Director, Business Development & Partnerships · Director, Corporate Wellness & Institute of Medical & Professional Excellence",
-    photo: teamPhoto("slash-churchill"),
+    name: "Founding Partnering Director — Business & Corporate",
+    role: "Group Director, Business Development & Partnerships · Director, Corporate Wellness & Institute of Medical & Professional Excellence",
+    photo: "",
   },
   {
-    name: "Pajero",
-    role: "Founding Partnering Director: Executive Office & Francophone · Group Director, Executive Office & Brand Coordination · Director, Français Connect Kenya (including Le Petit Café)",
-    photo: teamPhoto("pajero"),
+    name: "Founding Partnering Director — Executive Office & Francophone",
+    role: "Group Director, Executive Office & Brand Coordination · Director, Français Connect Kenya (including Le Petit Café)",
+    photo: "",
   },
   {
-    name: "Onesmus",
-    role: "Founding Partnering Director: Health & Technology · Group Director, Technology, Systems & Innovation · Director, Le Grand Healthcare & Aeromedical International",
-    photo: teamPhoto("onesmus"),
+    name: "Founding Partnering Director — Health & Technology",
+    role: "Group Director, Technology, Systems & Innovation · Director, Le Grand Healthcare & Aeromedical International",
+    photo: "",
   },
   {
-    name: "Rennick",
-    role: "Founding Partnering Director: Mosaic & Group Operations · Director, Mosaic Networks (including cyber training) · Assistant Group Operations Lead",
-    photo: teamPhoto("rennick"),
+    name: "Founding Partnering Director — Mosaic & Group Operations",
+    role: "Director, Mosaic Networks (including cyber training) · Assistant Group Operations Lead",
+    photo: "",
   },
 ];
 
 export const additionalLeadershipRoles = [
-  {
-    role: "Founding Partnering Director: Insurance",
-    who: "Director, Le Grand Global Health Assurance",
-    oversees: "Pillar 12; group-wide insurance and protection",
-  },
-  {
-    role: "Group Investment Director, Legal, Governance & Compliance Adviser, and Group Finance Manager",
-    who: "Single appointment (to be made)",
-    oversees: "Investment, legal, governance across all ten divisions; group finance management",
-  },
-  {
-    role: "International Liaison & Chinese Language Relations Officer",
-    who: "Vacant (interim cover: Managing Director & CEO)",
-    oversees: "Cross-border relationships and partnerships",
-  },
+  { role: "Founding Partnering Director: Insurance", who: "Director, Le Grand Global Health Assurance", oversees: "Pillar 12; group-wide insurance and protection" },
+  { role: "Group Investment Director, Legal, Governance & Compliance Adviser, and Group Finance Manager", who: "Single appointment (to be made)", oversees: "Investment, legal, governance across all ten divisions; group finance management" },
+  { role: "International Liaison & Chinese Language Relations Officer", who: "Vacant (interim cover: Managing Director & CEO)", oversees: "Cross-border relationships and partnerships" },
 ];
 
 export const sharedServices = [
@@ -1041,21 +977,9 @@ export const sharedServices = [
 ];
 
 export const pillars = [
-  {
-    number: "10",
-    title: "Ten Divisions, Ten Values, Ten Founding Roles",
-    text: "The ten operating divisions, ten core values and ten founding roles form the operating foundation of LE GRAND MEDART.",
-  },
-  {
-    number: "11",
-    title: "Leadership — MD & Partnering Directors",
-    text: "Pillar 11 is the Managing Director & CEO with the founding partnering directors: the leadership that builds the institution and governs the excellence of its success.",
-  },
-  {
-    number: "12",
-    title: "Le Grand Global Health Assurance",
-    text: "Pillar 12 is the group-wide insurance and protection pillar safeguarding the future of the institution and its clients.",
-  },
+  { number: "10", title: "Ten Divisions, Ten Values, Ten Founding Roles", text: "The ten operating divisions, ten core values and ten founding roles form the operating foundation of LE GRAND MEDART." },
+  { number: "11", title: "Leadership — MD & Partnering Directors", text: "Pillar 11 is the Managing Director & CEO with the founding partnering directors: the leadership that builds the institution and governs the excellence of its success." },
+  { number: "12", title: "Le Grand Global Health Assurance", text: "Pillar 12 is the group-wide insurance and protection pillar safeguarding the future of the institution and its clients." },
 ];
 
 export const trademarkRegister = [
@@ -1129,7 +1053,7 @@ export const siteNews = [
 
 export const siteResources = [
   { title: "Corporate Profile", desc: "Institution overview, ten divisions, governance and service standards." },
-  { title: "Operating Manual 2027–2037", desc: "Ten-year roadmap, twelve pillars, executive roles and sources of money." },
+  { title: "Operating Manual 2027–2037", desc: "Ten-year roadmap, twelve pillars, executive roles and institutional standards." },
   { title: "Policies & Frameworks", desc: "Governance, data protection, safeguarding and financial control policies." },
   { title: "Annual Impact Summary", desc: "Measurable outcomes, programme milestones and community impact." },
 ];
@@ -1154,17 +1078,17 @@ export const legalPages: LegalPage[] = [
   { slug: "safeguarding", title: "Safeguarding Policy", summary: "Our commitment to protecting children, vulnerable adults and communities across all programmes.", sections: [ { heading: "Zero tolerance", body: "LE GRAND MEDART maintains a zero-tolerance approach to abuse, exploitation, harassment and neglect across all divisions and partner activities." }, { heading: "Reporting and response", body: "Staff, partners and community members are expected to report safeguarding concerns immediately for confidential review and action." } ] },
   { slug: "code-of-conduct", title: "Code of Conduct", summary: "Professional, ethical and respectful conduct expected across all divisions and partner engagements.", sections: [ { heading: "Integrity and professionalism", body: "Directors, staff and representatives act with honesty, accountability, respect, confidentiality and compliance with applicable laws." }, { heading: "Conflicts of interest", body: "Related-party dealings, gifts and conflicts of interest must be declared and recorded transparently." } ] },
   { slug: "sitemap", title: "Global Sitemap", summary: "Directory of the main pages and ten division pages on this website.", sections: [ { heading: "Corporate pages", body: "Home, About Us, Our Divisions, Services & Solutions, Projects & Initiatives, Leadership & Governance, Testimonials, Partners & Collaborations, News & Insights, Careers, Resources & Publications, Contact Us, and Legal & Compliance pages." }, { heading: "Division pages", body: "Le Grand Healthcare, Français Connect Kenya, Le Grand Corporate Wellness, Le Grand Institute of Medical & Professional Excellence, Le Grand Aeromedical International, Mosaic Networks, Le Grand Finance, Le Grand Artemis, Le Grand Regional Humanitarian Action Hub, and Le Grand Global Sustainable Development Hub." } ] },
-];// ===== Image helpers for vivid section backgrounds =====
+];
+
+// ===== Image helpers for vivid section backgrounds =====
 export function getAllImages(): GalleryItem[] {
   const out: GalleryItem[] = [];
   const seen = new Set<string>();
-
   const add = (item: GalleryItem) => {
     if (!item?.src || seen.has(item.src)) return;
     seen.add(item.src);
     out.push(item);
   };
-
   for (const g of generalGallery) add(g);
   for (const d of divisions) for (const g of d.gallery) add(g);
   return out;

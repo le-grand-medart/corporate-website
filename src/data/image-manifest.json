@@ -1,21 +1,70 @@
 {
   "generatedAt": "2026",
-  "general": [],
+  "general": [
+    {
+      "src": "/images/gallery/general/01-institutional-event.jpg",
+      "caption": "Institutional Event"
+    }
+  ],
   "divisions": {
     "aeromedical": [
+      {
+        "src": "/images/gallery/aeromedical/02-air-transfer.jpg",
+        "caption": "Air Transfer"
+      },
       {
         "src": "/images/gallery/aeromedical/03-emergency-escort-team.jpg",
         "caption": "Emergency Escort Team"
       }
     ],
-    "artemis": [],
-    "corporate-wellness": [],
-    "finance": [],
-    "francais-connect": [],
-    "healthcare": [],
-    "humanitarian-hub": [],
-    "institute": [],
-    "mosaic-networks": [],
+    "artemis": [
+      {
+        "src": "/images/gallery/artemis/01-arts-studio.jpg",
+        "caption": "Arts Studio"
+      }
+    ],
+    "corporate-wellness": [
+      {
+        "src": "/images/gallery/corporate-wellness/01-workplace-wellness.jpg",
+        "caption": "Workplace Wellness"
+      }
+    ],
+    "finance": [
+      {
+        "src": "/images/gallery/finance/01-enterprise-finance.jpg",
+        "caption": "Enterprise Finance"
+      }
+    ],
+    "francais-connect": [
+      {
+        "src": "/images/gallery/francais-connect/01-french-culture.jpg",
+        "caption": "French Culture"
+      }
+    ],
+    "healthcare": [
+      {
+        "src": "/images/gallery/healthcare/01-medical-care.jpg",
+        "caption": "Medical Care"
+      }
+    ],
+    "humanitarian-hub": [
+      {
+        "src": "/images/gallery/humanitarian-hub/01-community-impact.jpg",
+        "caption": "Community Impact"
+      }
+    ],
+    "institute": [
+      {
+        "src": "/images/gallery/institute/01-training-class.jpg",
+        "caption": "Training Class"
+      }
+    ],
+    "mosaic-networks": [
+      {
+        "src": "/images/gallery/mosaic-networks/01-business-network.jpg",
+        "caption": "Business Network"
+      }
+    ],
     "sustainable-development": [
       {
         "src": "/images/gallery/sustainable-development/30-community-aid-30.jpg",
@@ -56,6 +105,10 @@
       {
         "src": "/images/gallery/sustainable-development/39-community-aid-39.jpg",
         "caption": "Community Aid 39"
+      },
+      {
+        "src": "/images/gallery/sustainable-development/39-sustainability.jpg",
+        "caption": "Sustainability"
       },
       {
         "src": "/images/gallery/sustainable-development/40-community-aid-40.jpg",

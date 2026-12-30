@@ -49,9 +49,7 @@ export default function Navbar() {
           <nav className="nav" aria-label="Primary navigation">
             <ul className="nav__list">
               <li className="nav__item">
-                <Link className="nav__link" href="/">
-                  Home
-                </Link>
+                <Link className="nav__link" href="/">Home</Link>
               </li>
 
               <li className="nav__item">
@@ -91,41 +89,13 @@ export default function Navbar() {
                 </div>
               </li>
 
-              <li className="nav__item">
-                <Link className="nav__link" href="/services">
-                  Services
-                </Link>
-              </li>
-              <li className="nav__item">
-                <Link className="nav__link" href="/projects">
-                  Projects
-                </Link>
-              </li>
-              <li className="nav__item">
-                <Link className="nav__link" href="/partners">
-                  Partners
-                </Link>
-              </li>
-              <li className="nav__item">
-                <Link className="nav__link" href="/news">
-                  News
-                </Link>
-              </li>
-              <li className="nav__item">
-                <Link className="nav__link" href="/careers">
-                  Careers
-                </Link>
-              </li>
-              <li className="nav__item">
-                <Link className="nav__link" href="/resources">
-                  Resources
-                </Link>
-              </li>
-              <li className="nav__item">
-                <Link className="nav__link" href="/leadership">
-                  Leadership
-                </Link>
-              </li>
+              <li className="nav__item"><Link className="nav__link" href="/services">Services</Link></li>
+              <li className="nav__item"><Link className="nav__link" href="/projects">Projects</Link></li>
+              <li className="nav__item"><Link className="nav__link" href="/partners">Partners</Link></li>
+              <li className="nav__item"><Link className="nav__link" href="/news">News</Link></li>
+              <li className="nav__item"><Link className="nav__link" href="/careers">Careers</Link></li>
+              <li className="nav__item"><Link className="nav__link" href="/resources">Resources</Link></li>
+              <li className="nav__item"><Link className="nav__link" href="/leadership">Leadership</Link></li>
             </ul>
           </nav>
 
@@ -139,20 +109,14 @@ export default function Navbar() {
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
           >
-            <span />
-            <span />
-            <span />
+            <span /><span /><span />
           </button>
         </div>
       </header>
 
       <div className="mobile-panel" hidden={!open}>
-        <Link className="mobile-link" href="/" onClick={() => setOpen(false)}>
-          Home
-        </Link>
-        <Link className="mobile-link" href="/about" onClick={() => setOpen(false)}>
-          About Us
-        </Link>
+        <Link className="mobile-link" href="/" onClick={() => setOpen(false)}>Home</Link>
+        <Link className="mobile-link" href="/about" onClick={() => setOpen(false)}>About Us</Link>
 
         <details className="mobile-details">
           <summary>Our Divisions (10)</summary>

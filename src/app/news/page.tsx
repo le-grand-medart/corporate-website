@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import PageHeroSlideshow from "@/components/PageHeroSlideshow";
 import { getAllImages, imageAt, siteNews } from "@/data/site";
 
 export const metadata = {
@@ -18,6 +19,7 @@ export default function NewsPage() {
       <Navbar />
 
       <section className="page-hero">
+        <PageHeroSlideshow />
         <div className="container">
           <div className="breadcrumb">
             <Link href="/">Home</Link>
@@ -56,41 +58,6 @@ export default function NewsPage() {
                 </Link>
               );
             })}
-          </div>
-        </div>
-      </section>
-
-      <section className="section section--white">
-        <div className="container">
-          <div className="section-head">
-            <span className="eyebrow eyebrow--vivid">Stay Informed</span>
-            <h2 className="h2">Public announcements &amp; updates.</h2>
-          </div>
-          <div className="grid grid--3">
-            <article className="card card--colorful">
-              <span className="card__num">Institutional News</span>
-              <h3 className="card__title">Corporate developments</h3>
-              <p className="card__text">
-                Major announcements, institutional milestones and new strategic
-                initiatives across the group.
-              </p>
-            </article>
-            <article className="card card--colorful" style={{ borderTopColor: "#2563EB" }}>
-              <span className="card__num">Division Updates</span>
-              <h3 className="card__title">Division activities</h3>
-              <p className="card__text">
-                New services, professional developments and achievements from our ten
-                specialist divisions.
-              </p>
-            </article>
-            <article className="card card--colorful" style={{ borderTopColor: "#10B981" }}>
-              <span className="card__num">Project Updates</span>
-              <h3 className="card__title">Milestones &amp; outcomes</h3>
-              <p className="card__text">
-                Project commencement announcements, implementation updates and
-                verified outcomes.
-              </p>
-            </article>
           </div>
         </div>
       </section>

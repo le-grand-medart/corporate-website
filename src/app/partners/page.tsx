@@ -1,14 +1,13 @@
-// src/app/partners/page.tsx
-
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import PageHeroSlideshow from "@/components/PageHeroSlideshow";
 import { sitePartners } from "@/data/site";
 
 export const metadata = {
   title: "Partners & Collaborations | LE GRAND MEDART",
   description:
-    "Strategic partnerships, institutional collaborations, development partners and partnership opportunities.",
+    "Strategic partnerships and collaboration opportunities with LE GRAND MEDART LTD.",
 };
 
 export default function PartnersPage() {
@@ -17,48 +16,56 @@ export default function PartnersPage() {
       <Navbar />
 
       <section className="page-hero">
+        <PageHeroSlideshow />
         <div className="container">
           <div className="breadcrumb">
             <Link href="/">Home</Link>
             <span>/</span>
             <span>Partners &amp; Collaborations</span>
           </div>
-          <span className="eyebrow">Partners &amp; Collaborations</span>
-          <h1>Strategic partnerships &amp; affiliations.</h1>
+          <span className="eyebrow">Building Strategic Relationships</span>
+          <h1>Our Partners and Collaborators.</h1>
           <p className="lede" style={{ marginTop: 12 }}>
-            Hospitals, airlines, schools, universities, counties, insurers and
-            development partners.
+            Partnerships are central to our institutional development, innovation and
+            sustainable impact.
           </p>
         </div>
       </section>
 
       <section className="section">
         <div className="container">
+          <div className="section-head">
+            <span className="eyebrow">Strategic Partnerships</span>
+            <h2 className="h2">Who We Work With</h2>
+          </div>
           <div className="logos">
-            {sitePartners.map((name) => (
-              <div className="logo-box" key={name}>
-                {name}
-              </div>
+            {sitePartners.map((p) => (
+              <div key={p} className="logo-box">{p}</div>
             ))}
           </div>
+        </div>
+      </section>
 
-          <div className="split" style={{ marginTop: 44 }}>
-            <div>
-              <span className="eyebrow">Partnership Opportunities</span>
-              <h2 className="h2" style={{ marginTop: 10 }}>
-                Become a partner.
-              </h2>
-              <p className="lede" style={{ marginTop: 12 }}>
-                We partner through documented agreements, joint projects,
-                tenders, corporate social investment and institutional training
-                contracts.
-              </p>
-            </div>
-            <div>
-              <Link href="/contact" className="btn btn--gold">
-                Submit partnership enquiry
-              </Link>
-            </div>
+      <section className="section section--light">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow">Working Together</span>
+            <h2 className="h2">Collaboration Opportunities</h2>
+          </div>
+          <div className="grid grid--2">
+            {[
+              "Joint projects",
+              "Institutional development",
+              "Professional collaboration",
+              "Knowledge exchange",
+              "Innovation",
+              "Community initiatives",
+              "Long‑term strategic relationships",
+            ].map((item) => (
+              <div key={item} className="card">
+                <h3 className="card__title" style={{ fontSize: "0.95rem" }}>{item}</h3>
+              </div>
+            ))}
           </div>
         </div>
       </section>

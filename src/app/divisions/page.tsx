@@ -2,6 +2,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import DivisionLogo from "@/components/DivisionLogo";
+import PageHeroSlideshow from "@/components/PageHeroSlideshow";
 import { divisions } from "@/data/site";
 
 export const metadata = {
@@ -16,6 +17,7 @@ export default function DivisionsPage() {
       <Navbar />
 
       <section className="page-hero">
+        <PageHeroSlideshow />
         <div className="container">
           <div className="breadcrumb">
             <Link href="/">Home</Link>
@@ -35,14 +37,10 @@ export default function DivisionsPage() {
       <section className="section section--vivid-gradient">
         <div className="container">
           <div className="division-cards">
-            {divisions.map((d, i) => {
+            {divisions.map((d) => {
               const cover = d.gallery?.[0]?.src || "";
               return (
-                <Link
-                  key={d.slug}
-                  href={`/divisions/${d.slug}`}
-                  className="division-card"
-                >
+                <Link key={d.slug} href={`/divisions/${d.slug}`} className="division-card">
                   <div
                     className="division-card__bg"
                     style={
@@ -68,41 +66,6 @@ export default function DivisionsPage() {
                 </Link>
               );
             })}
-          </div>
-        </div>
-      </section>
-
-      <section className="section section--white">
-        <div className="container">
-          <div className="section-head">
-            <span className="eyebrow eyebrow--vivid">How the Group Works</span>
-            <h2 className="h2">Independent divisions, shared standards.</h2>
-          </div>
-          <div className="grid grid--3">
-            <article className="card card--colorful">
-              <span className="card__num">01 · Specialisation</span>
-              <h3 className="card__title">Dedicated leadership</h3>
-              <p className="card__text">
-                Every division is led by its own director who reports weekly to the
-                Managing Director &amp; CEO on results, safety, licences and money.
-              </p>
-            </article>
-            <article className="card card--colorful" style={{ borderTopColor: "#2563EB" }}>
-              <span className="card__num">02 · Governance</span>
-              <h3 className="card__title">Shared institutional services</h3>
-              <p className="card__text">
-                Strategy, finance, brand, technology and partnerships run as group
-                shared services supporting all ten divisions.
-              </p>
-            </article>
-            <article className="card card--colorful" style={{ borderTopColor: "#10B981" }}>
-              <span className="card__num">03 · Accountability</span>
-              <h3 className="card__title">Ring-fenced funds</h3>
-              <p className="card__text">
-                Restricted grants and donor funds are held separately and never used
-                for commercial activity.
-              </p>
-            </article>
           </div>
         </div>
       </section>

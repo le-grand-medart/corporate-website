@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import PageHeroSlideshow from "@/components/PageHeroSlideshow";
 import { divisions, siteProjects } from "@/data/site";
 
 export const metadata = {
@@ -15,6 +16,7 @@ export default function ProjectsPage() {
       <Navbar />
 
       <section className="page-hero">
+        <PageHeroSlideshow />
         <div className="container">
           <div className="breadcrumb">
             <Link href="/">Home</Link>
@@ -37,11 +39,7 @@ export default function ProjectsPage() {
               const div = divisions.find((d) => d.slug === p.divisionSlug);
               const photo = div?.gallery?.[0]?.src || "";
               return (
-                <Link
-                  key={p.slug}
-                  href={`/projects/${p.slug}`}
-                  className="project-card-vivid"
-                >
+                <Link key={p.slug} href={`/projects/${p.slug}`} className="project-card-vivid">
                   <div
                     className="project-card-vivid__img"
                     style={
@@ -51,10 +49,7 @@ export default function ProjectsPage() {
                     }
                   />
                   <div className="project-card-vivid__body">
-                    <span
-                      className="project-card-vivid__status"
-                      style={{ background: p.color }}
-                    >
+                    <span className="project-card-vivid__status" style={{ background: p.color }}>
                       {p.status}
                     </span>
                     <h3>{p.title}</h3>
@@ -64,29 +59,6 @@ export default function ProjectsPage() {
                 </Link>
               );
             })}
-          </div>
-        </div>
-      </section>
-
-      <section className="section section--vivid-gradient">
-        <div className="container" style={{ textAlign: "center", maxWidth: 760, marginInline: "auto" }}>
-          <span className="eyebrow eyebrow--vivid" style={{ justifyContent: "center" }}>
-            Collaborate With Us
-          </span>
-          <h2 className="h2 h2--white" style={{ marginTop: 10 }}>
-            Have a project or initiative in mind?
-          </h2>
-          <p className="lede lede--white" style={{ margin: "14px auto 24px" }}>
-            Partner with the relevant division or contact our headquarters to discuss
-            collaboration, funding or implementation.
-          </p>
-          <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
-            <Link href="/contact" className="hero-btn hero-btn--gold">
-              Contact Us
-            </Link>
-            <Link href="/partners" className="hero-btn hero-btn--green">
-              Become a Partner
-            </Link>
           </div>
         </div>
       </section>

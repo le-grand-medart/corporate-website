@@ -1,48 +1,44 @@
-import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { siteFaqs, siteResources } from "@/data/site";
+import PageHeroSlideshow from "@/components/PageHeroSlideshow";
+import { siteResources } from "@/data/site";
 
-export const metadata = { title: "Resources & Publications | LE GRAND MEDART" };
+export const metadata = {
+  title: "Resources & Publications | LE GRAND MEDART",
+  description:
+    "Access publicly approved institutional information, publications and knowledge materials from LE GRAND MEDART LTD.",
+};
 
 export default function ResourcesPage() {
   return (
     <>
       <Navbar />
+
       <section className="page-hero">
+        <PageHeroSlideshow />
         <div className="container">
-          <div className="breadcrumb"><Link href="/">Home</Link><span>/</span><span>Resources &amp; Publications</span></div>
-          <span className="eyebrow">Resources &amp; Publications</span>
-          <h1>Institutional documents &amp; FAQs.</h1>
+          <span className="eyebrow">Resources and Publications</span>
+          <h1>Institutional Documents.</h1>
+          <p className="lede" style={{ marginTop: 14 }}>
+            Access publicly approved institutional information, publications and
+            knowledge materials.
+          </p>
         </div>
       </section>
+
       <section className="section">
         <div className="container">
-          <div className="section-head"><span className="eyebrow">Publications</span><h2 className="h2">Reports, profiles &amp; frameworks.</h2></div>
           <div className="grid grid--2">
-            {siteResources.map((r) => (
-              <article className="card" key={r.title}>
-                <h3 className="card__title">{r.title}</h3>
-                <p className="card__text">{r.desc}</p>
-                <span className="card__promise">Downloadable files can be attached via backend</span>
-              </article>
+            {siteResources.map((res) => (
+              <div key={res.title} className="card">
+                <h3 className="card__title">{res.title}</h3>
+                <p className="card__text">{res.desc}</p>
+              </div>
             ))}
           </div>
         </div>
       </section>
-      <section className="section section--light">
-        <div className="container">
-          <div className="section-head"><span className="eyebrow">Frequently Asked Questions</span><h2 className="h2">Common questions.</h2></div>
-          <div className="grid grid--2">
-            {siteFaqs.map((f) => (
-              <article className="card" key={f.q}>
-                <h3 className="card__title">{f.q}</h3>
-                <p className="card__text">{f.a}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
+
       <Footer />
     </>
   );

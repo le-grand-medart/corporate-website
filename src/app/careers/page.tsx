@@ -1,47 +1,86 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import Link from "next/link";
+import PageHeroSlideshow from "@/components/PageHeroSlideshow";
+import EnquiryForm from "@/components/EnquiryForm";
 
-export const metadata = { title: "Careers | LE GRAND MEDART" };
+export const metadata = {
+  title: "Careers | LE GRAND MEDART",
+  description:
+    "Careers and opportunities at LE GRAND MEDART LTD — a professional environment for individuals contributing to multidisciplinary objectives.",
+};
 
 export default function CareersPage() {
   return (
     <>
       <Navbar />
+
       <section className="page-hero">
+        <PageHeroSlideshow />
         <div className="container">
-          <div className="breadcrumb"><Link href="/">Home</Link><span>/</span><span>Careers</span></div>
           <span className="eyebrow">Careers</span>
-          <h1>Build your career with LE GRAND MEDART.</h1>
+          <h1>Careers at LE GRAND MEDART.</h1>
+          <p className="lede" style={{ marginTop: 14 }}>
+            A professional environment for individuals interested in contributing to
+            our multidisciplinary objectives.
+          </p>
         </div>
       </section>
+
       <section className="section">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow">Why Work With Us?</span>
+            <h2 className="h2">Professional Development</h2>
+          </div>
+          <div className="grid grid--3">
+            {[
+              "Professional development",
+              "Opportunities for learning",
+              "Collaboration",
+              "Innovation",
+              "Multidisciplinary exposure",
+              "Professional growth",
+              "Meaningful contribution",
+            ].map((item) => (
+              <div key={item} className="card">
+                <h3 className="card__title" style={{ fontSize: "0.95rem" }}>{item}</h3>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section section--light">
         <div className="container split">
           <div>
-            <span className="eyebrow">Opportunities &amp; Recruitment</span>
-            <h2 className="h2" style={{ marginTop: 10 }}>Current &amp; upcoming areas.</h2>
-            <ul className="list-check" style={{ marginTop: 14 }}>
-              <li><span>Clinical, nursing &amp; home care roles (Healthcare)</span></li>
-              <li><span>French trainers, translators &amp; exam coordinators</span></li>
-              <li><span>Occupational health &amp; corporate wellness officers</span></li>
-              <li><span>Aeromedical transfer coordinators &amp; clinical escorts</span></li>
-              <li><span>Finance, grants &amp; field programme officers</span></li>
-              <li><span>Creative production &amp; studio roles (Artemis)</span></li>
-            </ul>
+            <span className="eyebrow">Recruitment Process</span>
+            <h2 className="h2" style={{ marginTop: 8 }}>How We Hire</h2>
+            <div className="card" style={{ marginTop: 16 }}>
+              <ul className="list-check">
+                <li><span>Vacancy announcement</span></li>
+                <li><span>Application submission</span></li>
+                <li><span>Application review</span></li>
+                <li><span>Shortlisting</span></li>
+                <li><span>Interview</span></li>
+                <li><span>Selection and communication</span></li>
+              </ul>
+            </div>
           </div>
           <div>
-            <span className="eyebrow">Submit an Application</span>
-            <h2 className="h2" style={{ marginTop: 10 }}>Apply to join the team.</h2>
-            <form className="form" style={{ marginTop: 14 }}>
-              <div className="field"><label className="label">Full name</label><input className="input" placeholder="Your full name" /></div>
-              <div className="field"><label className="label">Email</label><input className="input" type="email" placeholder="you@email.com" /></div>
-              <div className="field"><label className="label">Role / Division of interest</label><input className="input" placeholder="e.g. Nursing, Français Connect, Finance" /></div>
-              <div className="field"><label className="label">Brief profile / cover note</label><textarea className="textarea" placeholder="Tell us about your experience and qualifications" /></div>
-              <button type="button" className="btn btn--gold">Submit application</button>
-            </form>
+            <span className="eyebrow">Apply Now</span>
+            <h2 className="h2" style={{ marginTop: 8 }}>Submit Your Application</h2>
+            <p className="lede" style={{ marginTop: 10, marginBottom: 16 }}>
+              Send your details and CV through this form. We are an equal opportunity
+              employer committed to fair, professional and non-discriminatory recruitment.
+            </p>
+            <EnquiryForm
+              subjectDefault="Job Application / Career Enquiry"
+              buttonText="Submit Application"
+            />
           </div>
         </div>
       </section>
+
       <Footer />
     </>
   );

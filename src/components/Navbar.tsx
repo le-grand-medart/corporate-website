@@ -1,5 +1,3 @@
-// src/components/Navbar.tsx
-
 "use client";
 
 import { useEffect, useRef, useState } from "react";
@@ -42,9 +40,7 @@ export default function Navbar() {
                 <span className="brand__mark">LG</span>
                 <span>
                   <span className="brand__name">LE GRAND MEDART</span>
-                  <span className="brand__tag">
-                    Care · Excellence · Innovation
-                  </span>
+                  <span className="brand__tag">Care · Excellence · Innovation</span>
                 </span>
               </>
             )}
@@ -52,29 +48,18 @@ export default function Navbar() {
 
           <nav className="nav" aria-label="Primary">
             <ul className="nav__list">
-              <li className="nav__item">
-                <Link className="nav__link" href="/">
-                  Home
-                </Link>
-              </li>
+              <li className="nav__item"><Link className="nav__link" href="/">Home</Link></li>
 
               <li className="nav__item">
                 <Link className="nav__link" href="/about">
                   About <span className="nav__caret" />
                 </Link>
                 <div className="dropdown" style={{ width: 300 }}>
-                  <Link href="/about" className="dropdown__link">
-                    <span className="dropdown__name">Company Overview</span>
-                  </Link>
-                  <Link href="/about#story" className="dropdown__link">
-                    <span className="dropdown__name">Our Story & Framework</span>
-                  </Link>
-                  <Link href="/about#vision" className="dropdown__link">
-                    <span className="dropdown__name">Vision, Mission & Values</span>
-                  </Link>
-                  <Link href="/about#governance" className="dropdown__link">
-                    <span className="dropdown__name">Governance & Accountability</span>
-                  </Link>
+                  <Link href="/about" className="dropdown__link"><span className="dropdown__name">Company Overview</span></Link>
+                  <Link href="/about#story" className="dropdown__link"><span className="dropdown__name">Story &amp; 10-11-12 Philosophy</span></Link>
+                  <Link href="/about#vision" className="dropdown__link"><span className="dropdown__name">Vision, Mission &amp; Values</span></Link>
+                  <Link href="/about#brand-manual" className="dropdown__link"><span className="dropdown__name">Brand Manual &amp; Colours</span></Link>
+                  <Link href="/about#governance" className="dropdown__link"><span className="dropdown__name">Trademarks &amp; Governance</span></Link>
                 </div>
               </li>
 
@@ -84,102 +69,44 @@ export default function Navbar() {
                 </Link>
                 <div className="dropdown">
                   {divisions.map((d) => (
-                    <Link
-                      key={d.slug}
-                      href={`/divisions/${d.slug}`}
-                      className="dropdown__link"
-                    >
-                      <span className="dropdown__num">{d.number}</span>
+                    <Link key={d.slug} href={`/divisions/${d.slug}`} className="dropdown__link">
+                      <span className="dropdown__num" style={{ color: d.accent }}>{d.number}</span>
                       <span className="dropdown__name">{d.name}</span>
                     </Link>
                   ))}
                 </div>
               </li>
 
-              <li className="nav__item">
-                <Link className="nav__link" href="/services">
-                  Services
-                </Link>
-              </li>
-
-              <li className="nav__item">
-                <Link className="nav__link" href="/projects">
-                  Projects
-                </Link>
-              </li>
-
-              <li className="nav__item">
-                <Link className="nav__link" href="/partners">
-                  Partners
-                </Link>
-              </li>
-
-              <li className="nav__item">
-                <Link className="nav__link" href="/news">
-                  News
-                </Link>
-              </li>
-
-              <li className="nav__item">
-                <Link className="nav__link" href="/careers">
-                  Careers
-                </Link>
-              </li>
-
-              <li className="nav__item">
-                <Link className="nav__link" href="/resources">
-                  Resources
-                </Link>
-              </li>
-
-              <li className="nav__item">
-                <Link className="nav__link" href="/leadership">
-                  Leadership
-                </Link>
-              </li>
+              <li className="nav__item"><Link className="nav__link" href="/services">Services</Link></li>
+              <li className="nav__item"><Link className="nav__link" href="/projects">Projects</Link></li>
+              <li className="nav__item"><Link className="nav__link" href="/partners">Partners</Link></li>
+              <li className="nav__item"><Link className="nav__link" href="/news">News</Link></li>
+              <li className="nav__item"><Link className="nav__link" href="/careers">Careers</Link></li>
+              <li className="nav__item"><Link className="nav__link" href="/resources">Resources</Link></li>
+              <li className="nav__item"><Link className="nav__link" href="/leadership">Leadership</Link></li>
             </ul>
           </nav>
 
-          <Link href="/contact" className="btn btn--gold header__cta">
-            Contact Us
-          </Link>
+          <Link href="/contact" className="btn btn--gold header__cta">Contact Us</Link>
 
-          <button
-            className="burger"
-            aria-label="Toggle menu"
-            aria-expanded={open}
-            onClick={() => setOpen((v) => !v)}
-          >
-            <span />
-            <span />
-            <span />
+          <button className="burger" aria-label="Toggle menu" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
+            <span /><span /><span />
           </button>
         </div>
       </header>
 
       <div className="mobile-panel" hidden={!open}>
-        <Link className="mobile-link" href="/" onClick={() => setOpen(false)}>
-          Home
-        </Link>
-        <Link className="mobile-link" href="/about" onClick={() => setOpen(false)}>
-          About Us
-        </Link>
-
+        <Link className="mobile-link" href="/" onClick={() => setOpen(false)}>Home</Link>
+        <Link className="mobile-link" href="/about" onClick={() => setOpen(false)}>About Us</Link>
         <details className="mobile-details">
           <summary>Our Divisions</summary>
           {divisions.map((d) => (
-            <Link
-              key={d.slug}
-              href={`/divisions/${d.slug}`}
-              className="dropdown__link"
-              onClick={() => setOpen(false)}
-            >
+            <Link key={d.slug} href={`/divisions/${d.slug}`} className="dropdown__link" onClick={() => setOpen(false)}>
               <span className="dropdown__num">{d.number}</span>
               <span className="dropdown__name">{d.name}</span>
             </Link>
           ))}
         </details>
-
         {[
           { href: "/services", label: "Services & Solutions" },
           { href: "/projects", label: "Projects & Initiatives" },
@@ -191,12 +118,7 @@ export default function Navbar() {
           { href: "/leadership", label: "Leadership & Governance" },
           { href: "/contact", label: "Contact Us" },
         ].map((l) => (
-          <Link
-            key={l.href}
-            className="mobile-link"
-            href={l.href}
-            onClick={() => setOpen(false)}
-          >
+          <Link key={l.href} className="mobile-link" href={l.href} onClick={() => setOpen(false)}>
             {l.label}
           </Link>
         ))}

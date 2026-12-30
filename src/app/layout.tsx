@@ -1,5 +1,3 @@
-// src/app/layout.tsx
-
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
@@ -18,18 +16,6 @@ export const metadata: Metadata = {
   },
   description:
     "LE GRAND MEDART LTD is a Kenyan multidisciplinary institution of ten divisions and twelve pillars — where compassionate care and service excellence meet innovation and creativity for a sustainable future.",
-  keywords: [
-    "LE GRAND MEDART",
-    "Le Grand Healthcare",
-    "Français Connect Kenya",
-    "Le Grand Corporate Wellness",
-    "Le Grand Institute of Medical & Professional Excellence",
-    "Le Grand Aeromedical International",
-    "Mosaic Networks",
-    "Le Grand Finance",
-    "Le Grand Artemis",
-    "Le Grand Global Health Assurance",
-  ],
   openGraph: {
     title: "LE GRAND MEDART | One Institution. Ten Divisions. One Greater Impact.",
     description:

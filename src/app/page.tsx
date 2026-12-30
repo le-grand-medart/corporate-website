@@ -1,381 +1,355 @@
-// src/app/page.tsx
-
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import LeaderAvatar from "@/components/LeaderAvatar";
 import DivisionLogo from "@/components/DivisionLogo";
-import { brand, divisions, leadership, sharedServices } from "@/data/site";
+import PhotoGallery from "@/components/PhotoGallery";
+import HeroCarousel from "@/components/HeroCarousel";
+import {
+  brand,
+  divisions,
+  generalGallery,
+  getAllImages,
+  heroImage,
+  imageAt,
+  pageHeroes,
+  pillars,
+  siteNews,
+  sitePartners,
+  siteProjects,
+  siteServices,
+  siteTestimonials,
+} from "@/data/site";
+
+function buildHeroSlides() {
+  const slides: { src: string; caption: string }[] = [];
+  const seen = new Set<string>();
+  const add = (src: string | undefined, caption: string) => {
+    if (!src || seen.has(src)) return;
+    seen.add(src);
+    slides.push({ src, caption });
+  };
+
+  add(heroImage, "LE GRAND MEDART");
+  for (const [key, src] of Object.entries(pageHeroes)) {
+    if (slides.length >= 8) break;
+    add(src, key.replace(/^page-/, "").replace(/[-_]/g, " "));
+  }
+  for (const g of generalGallery) {
+    if (slides.length >= 8) break;
+    add(g.src, g.caption);
+  }
+  if (slides.length < 8) {
+    for (const d of divisions) {
+      for (const g of d.gallery) {
+        if (slides.length >= 8) break;
+        add(g.src, g.caption);
+      }
+      if (slides.length >= 8) break;
+    }
+  }
+  return slides;
+}
 
 export default function Home() {
-  const founder = leadership[0];
-  const directors = leadership.slice(1);
+  const heroSlides = buildHeroSlides();
+  const pool = getAllImages();
+  const img = (i: number) => imageAt(pool, i);
 
   return (
     <>
       <Navbar />
 
-      <section className="hero">
-        <div className="container">
-          <div className="hero__inner">
-            <span className="hero__identity">{brand.identityLine}</span>
-            <h1 className="h1 hero__title">
-              Where Care Meets <em>Innovation</em> and <em>Creativity</em>.
-            </h1>
-            <p className="lede">
-              {brand.motto} LE GRAND MEDART brings together ten divisions and
-              twelve pillars under one corporate identity, headquarters and
-              governance standard.
-            </p>
-            <div className="hero__actions">
-              <Link href="/#divisions" className="btn btn--gold">
-                Explore our ten divisions
-              </Link>
-              <Link href="/#contact" className="btn btn--ghost">
-                Partner with us
-              </Link>
-            </div>
+      {/* ===== FULL-BLEED HERO ===== */}
+      <section className="hero-vivid">
+        <HeroCarousel images={heroSlides} interval={5000} />
+        <div className="hero-vivid__content">
+          <span className="hero-vivid__hashtag">{brand.identityLine}</span>
+          <h1 className="hero-vivid__title">
+            Where Care Meets <em>Innovation</em>
+            <br />
+            and <em>Creativity</em>
+          </h1>
+          <p className="hero-vivid__subtitle">{brand.motto}</p>
+          <div className="hero-vivid__actions">
+            <Link href="/divisions" className="hero-btn hero-btn--gold">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z" />
+              </svg>
+              Explore Ten Divisions
+            </Link>
+            <Link href="/contact" className="hero-btn hero-btn--green">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+              Partner With Us
+            </Link>
           </div>
+        </div>
+      </section>
 
-          <div className="hero__stats">
-            <div className="stat">
-              <div className="stat__value">10</div>
-              <div className="stat__label">
-                Divisions · Values · Founding Roles
+      {/* ===== VIVID STATS STRIP ===== */}
+      <section className="vivid-stats">
+        <div className="container">
+          <div className="vivid-stats__grid">
+            {[
+              { v: "10", l: "Specialist Divisions", c: "#F5B700" },
+              { v: "12", l: "Institutional Pillars", c: "#22D3EE" },
+              { v: "2027–37", l: "Framework Period", c: "#F472B6" },
+              { v: "1", l: "Parent Institution", c: "#A3E635" },
+            ].map((s) => (
+              <div key={s.l} className="vivid-stats__cell">
+                <div className="vivid-stats__value" style={{ color: s.c }}>{s.v}</div>
+                <div className="vivid-stats__label">{s.l}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== OVERVIEW with image collage ===== */}
+      <section className="section section--white">
+        <div className="container">
+          <div className="overview-grid">
+            <div className="overview-grid__text">
+              <span className="eyebrow eyebrow--vivid">Company Overview</span>
+              <h2 className="h2">An African multidisciplinary institution.</h2>
+              <p className="lede"><strong>Vision:</strong> {brand.vision}</p>
+              <p className="lede"><strong>Mission:</strong> {brand.mission}</p>
+              <ul className="list-check" style={{ marginTop: 16 }}>
+                <li><span><strong>Independent divisions:</strong> each has its own director, accounts and service standard.</span></li>
+                <li><span><strong>Shared services:</strong> governance, finance, brand, technology and partnerships support every division.</span></li>
+                <li><span><strong>Accountability:</strong> restricted grants ring-fenced; licences and donor funds tracked.</span></li>
+              </ul>
+              <div style={{ marginTop: 20 }}>
+                <Link href="/about" className="btn-vivid btn-vivid--purple">Read more about the institution →</Link>
               </div>
             </div>
-            <div className="stat">
-              <div className="stat__value">11</div>
-              <div className="stat__label">MD &amp; Partnering Directors</div>
-            </div>
-            <div className="stat">
-              <div className="stat__value">12</div>
-              <div className="stat__label">Global Health Assurance</div>
-            </div>
-            <div className="stat">
-              <div className="stat__value">2027–37</div>
-              <div className="stat__label">Framework Period</div>
+            <div className="overview-grid__images">
+              <div className="overview-photo overview-photo--a" style={{ backgroundImage: `url(${img(0)})` }} />
+              <div className="overview-photo overview-photo--b" style={{ backgroundImage: `url(${img(1)})` }} />
+              <div className="overview-photo overview-photo--c" style={{ backgroundImage: `url(${img(2)})` }} />
+              <div className="overview-photo overview-photo--d" style={{ backgroundImage: `url(${img(3)})` }} />
             </div>
           </div>
         </div>
       </section>
 
-      <section id="about" className="section">
-        <div className="container split">
-          <div className="section-head" style={{ marginBottom: 0 }}>
-            <span className="eyebrow">Brand foundation</span>
-            <h2 className="h2">An African multidisciplinary institution.</h2>
-            <p className="lede">
-              <strong>Vision:</strong> {brand.vision}
-            </p>
-            <p className="lede">
-              <strong>Mission:</strong> {brand.mission}
-            </p>
-            <div className="values-strip">
-              {brand.values.map((v) => (
-                <span className="value-pill" key={v}>
-                  {v}
-                </span>
-              ))}
-            </div>
-            <div style={{ marginTop: 18 }}>
-              <Link href="/about" className="btn btn--outline">
-                Read more about the institution
-              </Link>
-            </div>
-          </div>
-
-          <div>
-            <ul className="list-check">
-              <li>
-                <span>
-                  <strong>Parent company:</strong> LE GRAND MEDART provides
-                  corporate identity, headquarters, governance and brand across
-                  all ten divisions.
-                </span>
-              </li>
-              <li>
-                <span>
-                  <strong>Independent businesses:</strong> each division is an
-                  independent business with its own director, accounts and
-                  investor.
-                </span>
-              </li>
-              <li>
-                <span>
-                  <strong>Reporting:</strong> each divisional director reports
-                  weekly to the Managing Director &amp; CEO on results, safety,
-                  licences and money.
-                </span>
-              </li>
-              <li>
-                <span>
-                  <strong>Personal brand:</strong> LE GRAND G belongs to the
-                  Founder and CEO and is kept separate from company branding and
-                  the trademark register.
-                </span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section id="divisions" className="section section--light">
+      {/* ===== TEN DIVISIONS with photo tiles ===== */}
+      <section id="divisions" className="section section--vivid-gradient">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">Ten divisions · Ten services</span>
-            <h2 className="h2">
-              One institution. Ten divisions. One greater impact.
-            </h2>
-            <p className="lede">
-              Final division names as submitted for trademark search, each led
-              by a director accountable for its results and service standard.
-              Open any division to see its sources of money, full service
-              portfolio, roles and market opportunities.
-            </p>
+            <span className="eyebrow eyebrow--vivid">Our Divisions</span>
+            <h2 className="h2 h2--white">One institution. Ten specialist divisions.</h2>
+            <p className="lede lede--white">Click any division to open its dedicated page with full mandate, services, sources of money, roles, opportunities and photo gallery.</p>
           </div>
 
-          <div className="grid grid--3">
-            {divisions.map((d) => (
-              <article key={d.slug} id={d.slug} className="card">
-                <DivisionLogo src={d.logo} alt={d.name} number={d.number} />
-                <span className="card__num">{d.number}</span>
-                <h3 className="card__title">{d.name}</h3>
-                {d.promise && <p className="card__promise">“{d.promise}”</p>}
-                <p className="card__text">{d.summary}</p>
-
-                <p className="art-statement">
-                  ART — A: {d.art.a} R: {d.art.r} T: {d.art.t}
-                </p>
-
-                <div className="card__tags">
-                  {d.tags.map((t) => (
-                    <span className="tag" key={t}>
-                      {t}
-                    </span>
-                  ))}
-                </div>
-
-                <div className="card__director">
-                  <LeaderAvatar name={d.lead} photo={d.leadPhoto} />
-                  <div>
-                    <div className="card__director-name">{d.lead}</div>
-                    <div className="card__director-role">Director</div>
+          <div className="division-cards">
+            {divisions.map((d, i) => {
+              const cover = d.gallery[0]?.src || img(i);
+              return (
+                <Link key={d.slug} href={`/divisions/${d.slug}`} className="division-card">
+                  <div className="division-card__bg" style={{ backgroundImage: `url(${cover})` }} />
+                  <div className="division-card__overlay" style={{ background: `linear-gradient(180deg, transparent 30%, ${d.accent}f0 100%)` }} />
+                  <div className="division-card__logo">
+                    <DivisionLogo src={d.logo} alt={d.name} number={d.number} />
                   </div>
-                </div>
-
-                <div style={{ marginTop: 12 }}>
-                  <Link
-                    href={`/divisions/${d.slug}`}
-                    className="btn btn--outline"
-                    style={{ padding: "10px 18px", fontSize: "0.85rem" }}
-                  >
-                    Open division page →
-                  </Link>
-                </div>
-              </article>
-            ))}
+                  <div className="division-card__content">
+                    <span className="division-card__num">{d.number}</span>
+                    <span className="division-card__name">{d.name}</span>
+                    <span className="division-card__focus">{d.focus}</span>
+                  </div>
+                </Link>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      <section id="pillars" className="section section--burgundy">
+      {/* ===== FEATURED SERVICES with photo cards ===== */}
+      <section className="section section--white">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">The 10 · 11 · 12 philosophy</span>
-            <h2 className="h2">{brand.philosophy}</h2>
-            <p className="lede">
-              10 builds the institution. 11 governs its success. 12 protects its
-              future.
-            </p>
+            <span className="eyebrow eyebrow--vivid">Featured Services</span>
+            <h2 className="h2">Practical solutions across the group.</h2>
           </div>
-
-          <div className="grid grid--3">
-            <article className="card">
-              <span className="pillar__letter">10</span>
-              <h3 className="card__title">Ten Divisions &amp; Ten Values</h3>
-              <p className="card__text">
-                The ten operating divisions, ten core values and ten founding
-                roles form the operating foundation of LE GRAND MEDART.
-              </p>
-            </article>
-
-            <article className="card">
-              <span className="pillar__letter">11</span>
-              <h3 className="card__title">
-                Leadership — MD &amp; Partnering Directors
-              </h3>
-              <p className="card__text">
-                Pillar 11 is the Managing Director &amp; CEO together with the
-                founding partnering directors: the leadership that builds the
-                institution and governs the excellence of its success.
-              </p>
-            </article>
-
-            <article className="card">
-              <span className="pillar__letter">12</span>
-              <h3 className="card__title">Le Grand Global Health Assurance</h3>
-              <p className="card__text">
-                Pillar 12 is the group-wide insurance and protection pillar,
-                safeguarding the future of the institution and its clients.
-              </p>
-            </article>
+          <div className="service-cards">
+            {siteServices.slice(0, 6).map((s, i) => {
+              const photo = img(4 + i);
+              return (
+                <Link key={s.slug} href={`/services/${s.slug}`} className="service-card-vivid">
+                  <div className="service-card-vivid__bg" style={{ backgroundImage: `url(${photo})` }} />
+                  <div className="service-card-vivid__overlay" style={{ background: `linear-gradient(180deg, transparent 20%, ${s.color}ee 100%)` }} />
+                  <div className="service-card-vivid__content">
+                    <h3>{s.title}</h3>
+                    <p>{s.desc}</p>
+                    <span className="service-card-vivid__cta">Read more →</span>
+                  </div>
+                </Link>
+              );
+            })}
           </div>
-
-          <div className="section-head" style={{ marginTop: 72 }}>
-            <span className="eyebrow">Group shared services</span>
-            <h2 className="h2" style={{ fontSize: "clamp(1.5rem,2.6vw,2rem)" }}>
-              The corporate backbone behind the ten divisions.
-            </h2>
-          </div>
-
-          <div className="grid grid--3">
-            {sharedServices.map((s) => (
-              <article className="card" key={s.name}>
-                <h3 className="card__title">{s.name}</h3>
-                <p className="card__text">{s.text}</p>
-              </article>
-            ))}
-          </div>
-
-          <div style={{ marginTop: 28 }}>
-            <Link href="/services" className="btn btn--gold">
-              View all services &amp; pillars
-            </Link>
+          <div style={{ marginTop: 26, textAlign: "center" }}>
+            <Link href="/services" className="btn-vivid btn-vivid--blue">View all services →</Link>
           </div>
         </div>
       </section>
 
-      <section id="leadership" className="section">
-        <div className="container">
-          <div className="section-head">
-            <span className="eyebrow">Pillar 11 · Leadership</span>
-            <h2 className="h2">
-              Led by the Managing Director &amp; founding partnering directors.
-            </h2>
-            <p className="lede">
-              LE GRAND MEDART is led by its Managing Director &amp; CEO, Regan
-              Chisienya Mmasi, together with the founding partnering directors
-              overseeing the ten divisions and their branches.
-            </p>
-          </div>
-
-          <div className="founder-card">
-            <LeaderAvatar name={founder.name} photo={founder.photo} />
-            <div>
-              <span className="eyebrow">
-                Managing Director &amp; CEO · Pillar 11
-              </span>
-              <h3 className="founder-card__name">{founder.name}</h3>
-              <p className="founder-card__role">{founder.role}</p>
-              {founder.note && (
-                <p className="founder-card__note">{founder.note}</p>
-              )}
+      {/* ===== CORPORATE GALLERY ===== */}
+      {generalGallery.length > 0 && (
+        <section className="section section--vivid-gradient-2">
+          <div className="container">
+            <div className="section-head">
+              <span className="eyebrow eyebrow--vivid">Corporate Gallery</span>
+              <h2 className="h2 h2--white">Institutional moments &amp; events.</h2>
             </div>
+            <PhotoGallery items={generalGallery.slice(0, 8)} accent="#F5B700" />
           </div>
+        </section>
+      )}
 
-          <div className="grid grid--2">
-            {directors.map((p) => (
-              <div className="leader-card" key={p.name}>
-                <LeaderAvatar name={p.name} photo={p.photo} />
-                <div>
-                  <h3 className="leader-card__name">{p.name}</h3>
-                  <p className="leader-card__role">{p.role}</p>
-                </div>
+      {/* ===== PROJECTS with photo cards ===== */}
+      <section className="section section--white">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow eyebrow--vivid">Strategic Projects</span>
+            <h2 className="h2">Flagship initiatives and milestones.</h2>
+          </div>
+          <div className="project-cards">
+            {siteProjects.slice(0, 3).map((p, i) => {
+              const photo = img(10 + i);
+              return (
+                <Link key={p.slug} href={`/projects/${p.slug}`} className="project-card-vivid">
+                  <div className="project-card-vivid__img" style={{ backgroundImage: `url(${photo})` }} />
+                  <div className="project-card-vivid__body">
+                    <span className="project-card-vivid__status" style={{ background: p.color }}>{p.status}</span>
+                    <h3>{p.title}</h3>
+                    <p>{p.desc}</p>
+                    <span className="project-card-vivid__div">{p.division}</span>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+          <div style={{ marginTop: 26, textAlign: "center" }}>
+            <Link href="/projects" className="btn-vivid btn-vivid--green">All projects &amp; initiatives →</Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== TESTIMONIALS with photo backgrounds ===== */}
+      <section className="section section--vivid-gradient">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow eyebrow--vivid">Testimonials</span>
+            <h2 className="h2 h2--white">What partners and clients say.</h2>
+          </div>
+          <div className="testimonial-cards">
+            {siteTestimonials.map((t, i) => {
+              const photo = img(14 + i);
+              return (
+                <article key={t.name} className="testimonial-card-vivid">
+                  <div className="testimonial-card-vivid__bg" style={{ backgroundImage: `url(${photo})` }} />
+                  <div className="testimonial-card-vivid__overlay" />
+                  <div className="testimonial-card-vivid__content">
+                    <p className="testimonial-card-vivid__quote">“{t.quote}”</p>
+                    <div className="testimonial-card-vivid__name">{t.name}</div>
+                    <div className="testimonial-card-vivid__role">{t.role}</div>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+          <div style={{ marginTop: 26, textAlign: "center" }}>
+            <Link href="/testimonials" className="btn-vivid btn-vivid--white">View all testimonials →</Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== PARTNERS ===== */}
+      <section className="section section--white">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow eyebrow--vivid">Partners &amp; Affiliations</span>
+            <h2 className="h2">We deliver through institutions.</h2>
+          </div>
+          <div className="partner-strip">
+            {sitePartners.map((name, i) => (
+              <div key={name} className="partner-chip">
+                <div className="partner-chip__img" style={{ backgroundImage: `url(${img(20 + i)})` }} />
+                <span>{name}</span>
               </div>
             ))}
           </div>
-
-          <div style={{ marginTop: 28 }}>
-            <Link href="/leadership" className="btn btn--outline">
-              View full leadership page →
-            </Link>
+          <div style={{ marginTop: 26, textAlign: "center" }}>
+            <Link href="/partners" className="btn-vivid btn-vivid--purple">Explore partnerships →</Link>
           </div>
         </div>
       </section>
 
-      <section id="contact" className="section section--light">
-        <div className="container split">
-          <div>
-            <span className="eyebrow">Contact</span>
-            <h2 className="h2" style={{ marginTop: 14 }}>
-              Let&apos;s build something that lasts.
-            </h2>
-            <p className="lede" style={{ marginTop: 14 }}>
-              For partnerships, tenders, institutional programmes or division
-              enquiries, reach the headquarters in {brand.location}.
-            </p>
-
-            <ul className="list-check" style={{ marginTop: 28 }}>
-              <li>
-                <span>
-                  <strong>Headquarters:</strong> {brand.location}
-                </span>
-              </li>
-              <li>
-                <span>
-                  <strong>Email:</strong> {brand.email}
-                </span>
-              </li>
-              <li>
-                <span>
-                  <strong>Web:</strong> {brand.website}
-                </span>
-              </li>
-            </ul>
+      {/* ===== NEWS with photo cards ===== */}
+      <section className="section section--vivid-gradient-2">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow eyebrow--vivid">Latest News</span>
+            <h2 className="h2 h2--white">News &amp; Insights.</h2>
           </div>
+          <div className="news-cards">
+            {siteNews.map((n, i) => {
+              const photo = img(26 + i);
+              return (
+                <Link key={n.slug} href={`/news/${n.slug}`} className="news-card-vivid">
+                  <div className="news-card-vivid__img" style={{ backgroundImage: `url(${photo})` }} />
+                  <div className="news-card-vivid__body">
+                    <span className="news-card-vivid__date">{n.date}</span>
+                    <h3>{n.title}</h3>
+                    <p>{n.excerpt}</p>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+          <div style={{ marginTop: 26, textAlign: "center" }}>
+            <Link href="/news" className="btn-vivid btn-vivid--white">All news &amp; updates →</Link>
+          </div>
+        </div>
+      </section>
 
-          <form className="form">
-            <div className="field">
-              <label className="label" htmlFor="name">
-                Full name
-              </label>
-              <input id="name" name="name" className="input" placeholder="Your name" />
-            </div>
+      {/* ===== 10 · 11 · 12 PHILOSOPHY with bg image ===== */}
+      <section className="section section--image-bg" style={{ backgroundImage: `url(${img(30)})` }}>
+        <div className="section--image-bg__overlay" />
+        <div className="container" style={{ position: "relative", zIndex: 1 }}>
+          <div className="section-head">
+            <span className="eyebrow eyebrow--vivid">The 10 · 11 · 12 philosophy</span>
+            <h2 className="h2 h2--white">{brand.philosophy}</h2>
+          </div>
+          <div className="pillar-cards">
+            {pillars.map((p) => (
+              <article key={p.number} className="pillar-card-vivid">
+                <div className="pillar-card-vivid__number">{p.number}</div>
+                <h3>{p.title}</h3>
+                <p>{p.text}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
 
-            <div className="field">
-              <label className="label" htmlFor="email">
-                Email
-              </label>
-              <input
-                id="email"
-                name="email"
-                type="email"
-                className="input"
-                placeholder="you@organisation.com"
-              />
-            </div>
-
-            <div className="field">
-              <label className="label" htmlFor="division">
-                Division of interest
-              </label>
-              <select id="division" name="division" className="select">
-                <option value="">Select a division</option>
-                {divisions.map((d) => (
-                  <option value={d.slug} key={d.slug}>
-                    {d.name}
-                  </option>
-                ))}
-              </select>
-            </div>
-
-            <div className="field">
-              <label className="label" htmlFor="message">
-                Message
-              </label>
-              <textarea
-                id="message"
-                name="message"
-                className="textarea"
-                placeholder="Tell us about your organisation and what you need."
-              />
-            </div>
-
-            <button type="button" className="btn btn--gold">
-              Send enquiry
-            </button>
-          </form>
+      {/* ===== CONTACT CTA with image bg ===== */}
+      <section className="section section--cta-image" style={{ backgroundImage: `url(${img(33)})` }}>
+        <div className="section--cta-image__overlay" />
+        <div className="container" style={{ position: "relative", zIndex: 1, textAlign: "center", maxWidth: 820, marginInline: "auto" }}>
+          <span className="eyebrow eyebrow--vivid" style={{ justifyContent: "center" }}>Get in touch</span>
+          <h2 className="h2 h2--white" style={{ marginTop: 12 }}>Let&apos;s build something that lasts.</h2>
+          <p className="lede lede--white" style={{ margin: "16px auto 26px" }}>
+            For corporate enquiries, division consultations, tenders or partnerships, contact our Nairobi headquarters.
+          </p>
+          <div style={{ display: "flex", gap: 14, justifyContent: "center", flexWrap: "wrap" }}>
+            <Link href="/contact" className="hero-btn hero-btn--gold">Contact Us</Link>
+            <Link href="/careers" className="hero-btn hero-btn--blue">Careers</Link>
+            <Link href="/resources" className="hero-btn hero-btn--green">Resources &amp; Publications</Link>
+          </div>
         </div>
       </section>
 

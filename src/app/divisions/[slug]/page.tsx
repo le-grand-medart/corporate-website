@@ -1,13 +1,11 @@
-// src/app/divisions/[slug]/page.tsx
-
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import LeaderAvatar from "@/components/LeaderAvatar";
+import PhotoGallery from "@/components/PhotoGallery";
 import { divisions } from "@/data/site";
 
-// BACKEND HOOK: replace with API/database fetch when ready
 export function generateStaticParams() {
   return divisions.map((d) => ({ slug: d.slug }));
 }
@@ -38,13 +36,20 @@ export default async function DivisionPage({
   const division = divisions[index];
   const prev = index > 0 ? divisions[index - 1] : null;
   const next = index < divisions.length - 1 ? divisions[index + 1] : null;
+  const cover = division.gallery?.[0]?.src || "";
 
   return (
     <>
       <Navbar />
 
-      {/* 1. DIVISION INTRODUCTION & ART */}
-      <section className="page-hero">
+      <section
+        className="page-hero"
+        style={{
+          background: cover
+            ? `linear-gradient(135deg, rgba(43,0,9,0.92) 0%, ${division.accent}e6 58%, rgba(16,42,84,0.92) 100%), url(${cover}) center/cover no-repeat`
+            : `linear-gradient(135deg, #2b0009 0%, ${division.accent} 58%, #102a54 100%)`,
+        }}
+      >
         <div className="container">
           <div className="breadcrumb">
             <Link href="/">Home</Link>
@@ -65,7 +70,6 @@ export default async function DivisionPage({
                 {division.summary}
               </p>
             </div>
-
             <div className="page-hero__logo-box">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={division.logo} alt={division.name} />
@@ -74,15 +78,10 @@ export default async function DivisionPage({
 
           <div className="detail-meta">
             <div className="detail-director">
-              <LeaderAvatar
-                name={division.lead}
-                photo={division.leadPhoto}
-              />
+              <LeaderAvatar name={division.lead} photo={division.leadPhoto} />
               <div>
                 <div className="detail-director__name">{division.lead}</div>
-                <div className="detail-director__role">
-                  {division.leadRole}
-                </div>
+                <div className="detail-director__role">{division.leadRole}</div>
               </div>
             </div>
             <div>
@@ -108,13 +107,10 @@ export default async function DivisionPage({
         </div>
       </section>
 
-      {/* 2 & 3. MANDATE, STRATEGIC OBJECTIVES, VISION & MISSION */}
-      <section className="section">
+      <section className="section section--white">
         <div className="container split">
           <div>
-            <span className="eyebrow">
-              Mandate, Vision &amp; Mission
-            </span>
+            <span className="eyebrow eyebrow--vivid">Mandate, Vision &amp; Mission</span>
             <h2 className="h2" style={{ marginTop: 10 }}>
               {division.mandate}
             </h2>
@@ -125,9 +121,8 @@ export default async function DivisionPage({
               <strong>Mission:</strong> {division.mission}
             </p>
           </div>
-
           <div>
-            <span className="eyebrow">Strategic Objectives</span>
+            <span className="eyebrow eyebrow--vivid">Strategic Objectives</span>
             <h2 className="h2" style={{ marginTop: 10, fontSize: "1.4rem" }}>
               What this division commits to deliver.
             </h2>
@@ -142,16 +137,19 @@ export default async function DivisionPage({
         </div>
       </section>
 
-      {/* 4. CORE ACTIVITIES */}
-      <section className="section section--light">
+      <section className="section section--color-band">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">Core Activities</span>
+            <span className="eyebrow eyebrow--vivid">Core Activities</span>
             <h2 className="h2">Day-to-day work of the division.</h2>
           </div>
           <div className="opp-grid">
             {division.activities.map((a) => (
-              <div className="opp-item" key={a}>
+              <div
+                className="opp-item"
+                key={a}
+                style={{ borderLeftColor: division.accent }}
+              >
                 {a}
               </div>
             ))}
@@ -159,16 +157,19 @@ export default async function DivisionPage({
         </div>
       </section>
 
-      {/* 5. SERVICES & PROGRAMMES (PORTFOLIO) */}
-      <section className="section">
+      <section className="section section--white">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">Services &amp; Programmes</span>
+            <span className="eyebrow eyebrow--vivid">Services &amp; Programmes</span>
             <h2 className="h2">Detailed service portfolio.</h2>
           </div>
           <div className="grid grid--2">
             {division.portfolio.map((g) => (
-              <div className="service-group" key={g.group}>
+              <div
+                className="service-group"
+                key={g.group}
+                style={{ borderTopColor: division.accent }}
+              >
                 <h3>{g.group}</h3>
                 <div className="service-list">
                   {g.services.map((s) => (
@@ -184,16 +185,31 @@ export default async function DivisionPage({
         </div>
       </section>
 
-      {/* SOURCES OF MONEY & MARKET OPPORTUNITIES */}
-      <section className="section section--light">
+      <section className="section section--vivid-gradient-2">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">Sustainability &amp; Income</span>
-            <h2 className="h2">
-              Sources of money &amp; market opportunities.
+            <span className="eyebrow eyebrow--vivid">Photo Gallery</span>
+            <h2 className="h2 h2--white">
+              {division.name} in action ({division.gallery.length} photos).
             </h2>
+            <p className="lede lede--white">
+              Click any photo to view full size and browse through the gallery.
+            </p>
           </div>
+          <PhotoGallery
+            items={division.gallery}
+            accent={division.accent}
+            emptyText={`Photos for ${division.name} will appear here once placed in public/images/gallery/${division.slug}/ and you run npm run scan.`}
+          />
+        </div>
+      </section>
 
+      <section className="section section--white">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow eyebrow--vivid">Sustainability &amp; Income</span>
+            <h2 className="h2">Sources of money &amp; market opportunities.</h2>
+          </div>
           <div className="table-wrap">
             <table className="data-table">
               <thead>
@@ -216,10 +232,13 @@ export default async function DivisionPage({
               </tbody>
             </table>
           </div>
-
           <div className="opp-grid" style={{ marginTop: 20 }}>
             {division.opportunities.map((o) => (
-              <div className="opp-item" key={o}>
+              <div
+                className="opp-item"
+                key={o}
+                style={{ borderLeftColor: division.accent }}
+              >
                 {o}
               </div>
             ))}
@@ -227,17 +246,20 @@ export default async function DivisionPage({
         </div>
       </section>
 
-      {/* 6 & 7. PROJECTS, PARTNERSHIPS & LEADERSHIP */}
-      <section className="section">
+      <section className="section section--light">
         <div className="container split">
           <div>
-            <span className="eyebrow">Projects &amp; Initiatives</span>
+            <span className="eyebrow eyebrow--vivid">Projects &amp; Initiatives</span>
             <h2 className="h2" style={{ marginTop: 8, fontSize: "1.5rem" }}>
               Ongoing and planned work.
             </h2>
             <div style={{ display: "grid", gap: 10, marginTop: 14 }}>
               {division.projects.map((p) => (
-                <div className="role-item" key={p.title}>
+                <div
+                  className="role-item"
+                  key={p.title}
+                  style={{ borderLeftColor: division.accent }}
+                >
                   <strong>
                     {p.title}{" "}
                     <span
@@ -256,7 +278,7 @@ export default async function DivisionPage({
             </div>
 
             <span
-              className="eyebrow"
+              className="eyebrow eyebrow--vivid"
               style={{ marginTop: 26, display: "inline-flex" }}
             >
               Partnerships
@@ -274,11 +296,10 @@ export default async function DivisionPage({
           </div>
 
           <div>
-            <span className="eyebrow">Leadership &amp; Contacts</span>
+            <span className="eyebrow eyebrow--vivid">Leadership &amp; Roles</span>
             <h2 className="h2" style={{ marginTop: 8, fontSize: "1.5rem" }}>
-              Division management &amp; roles.
+              Executive &amp; operational roles.
             </h2>
-
             <div style={{ display: "grid", gap: 10, marginTop: 14 }}>
               {division.roles.map((r) => (
                 <div className="role-item" key={r.role}>
@@ -300,58 +321,17 @@ export default async function DivisionPage({
         </div>
       </section>
 
-      {/* 9. GALLERY (BACKEND-READY PLACEHOLDER) */}
-      <section className="section section--light">
-        <div className="container">
-          <div className="section-head">
-            <span className="eyebrow">Gallery &amp; Imagery</span>
-            <h2 className="h2">Division photos &amp; visual updates.</h2>
-          </div>
-          {division.gallery.length > 0 ? (
-            <div className="gallery-grid">
-              {division.gallery.map((img) => (
-                <figure key={img.src} style={{ margin: 0 }}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={img.src}
-                    alt={img.caption}
-                    style={{ borderRadius: 12 }}
-                  />
-                  <figcaption
-                    style={{
-                      fontSize: "0.8rem",
-                      color: "#4b4f56",
-                      marginTop: 6,
-                    }}
-                  >
-                    {img.caption}
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
-          ) : (
-            <div className="gallery-empty">
-              Photos for <strong>{division.name}</strong> will appear here once
-              added to <code>public/images/gallery/</code> via the backend /
-              content admin.
-            </div>
-          )}
-        </div>
-      </section>
-
-      {/* 10. ENQUIRY / ENGAGEMENT FORM */}
-      <section className="section">
+      <section className="section section--vivid-gradient">
         <div className="container split">
           <div>
-            <span className="eyebrow">Division Enquiry</span>
-            <h2 className="h2" style={{ marginTop: 8 }}>
+            <span className="eyebrow eyebrow--vivid">Division Enquiry</span>
+            <h2 className="h2 h2--white" style={{ marginTop: 8 }}>
               Engage {division.name}.
             </h2>
-            <p className="lede" style={{ marginTop: 10 }}>
-              Send an enquiry directly to this division’s team. This form is
-              ready to be connected to your backend API or email service.
+            <p className="lede lede--white" style={{ marginTop: 10 }}>
+              Send an enquiry directly to this division’s team.
             </p>
-            <p className="lede" style={{ marginTop: 8 }}>
+            <p className="lede lede--white" style={{ marginTop: 8 }}>
               Direct contact: <strong>{division.enquiryEmail}</strong>
             </p>
           </div>
@@ -363,18 +343,11 @@ export default async function DivisionPage({
             </div>
             <div className="field">
               <label className="label">Email</label>
-              <input
-                className="input"
-                type="email"
-                placeholder="you@organisation.com"
-              />
+              <input className="input" type="email" placeholder="you@organisation.com" />
             </div>
             <div className="field">
               <label className="label">Subject / Service</label>
-              <input
-                className="input"
-                placeholder={`Enquiry for ${division.name}`}
-              />
+              <input className="input" placeholder={`Enquiry for ${division.name}`} />
             </div>
             <div className="field">
               <label className="label">Message</label>
@@ -383,32 +356,25 @@ export default async function DivisionPage({
                 placeholder={`Tell us what you need from ${division.name}`}
               />
             </div>
-            <button type="button" className="btn btn--gold">
+            <button type="button" className="hero-btn hero-btn--gold">
               Send division enquiry
             </button>
           </form>
         </div>
       </section>
 
-      {/* PREV / NEXT DIVISION */}
       <section className="section section--light" style={{ paddingTop: 32 }}>
         <div className="container">
           <div className="div-nav">
             {prev ? (
-              <Link
-                href={`/divisions/${prev.slug}`}
-                className="btn btn--outline"
-              >
+              <Link href={`/divisions/${prev.slug}`} className="btn btn--outline">
                 ← {prev.number}: {prev.name}
               </Link>
             ) : (
               <span />
             )}
             {next ? (
-              <Link
-                href={`/divisions/${next.slug}`}
-                className="btn btn--outline"
-              >
+              <Link href={`/divisions/${next.slug}`} className="btn btn--outline">
                 {next.number}: {next.name} →
               </Link>
             ) : (

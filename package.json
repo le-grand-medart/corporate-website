@@ -3,8 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "scan": "node scripts/scan-images.mjs",
+    "dev": "node scripts/scan-images.mjs && next dev",
+    "build": "node scripts/scan-images.mjs && next build",
     "start": "next start",
     "lint": "eslint"
   },

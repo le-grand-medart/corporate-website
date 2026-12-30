@@ -1,14 +1,8 @@
-// src/components/LeaderAvatar.tsx
-
 "use client";
 
 import { useState } from "react";
 
-type Props = {
-  name: string;
-  photo?: string;
-  className?: string;
-};
+type Props = { name: string; photo?: string; className?: string };
 
 export default function LeaderAvatar({ name, photo, className = "" }: Props) {
   const [failed, setFailed] = useState(false);
@@ -28,12 +22,7 @@ export default function LeaderAvatar({ name, photo, className = "" }: Props) {
     <div className={`avatar ${className}`.trim()}>
       {showImage ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img
-          src={photo}
-          alt={name}
-          loading="lazy"
-          onError={() => setFailed(true)}
-        />
+        <img src={photo} alt={name} loading="lazy" onError={() => setFailed(true)} />
       ) : (
         <span className="avatar__initials">{initials}</span>
       )}

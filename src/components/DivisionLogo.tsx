@@ -1,14 +1,8 @@
-// src/components/DivisionLogo.tsx
-
 "use client";
 
 import { useState } from "react";
 
-type Props = {
-  src: string;
-  alt: string;
-  number: string;
-};
+type Props = { src: string; alt: string; number: string };
 
 export default function DivisionLogo({ src, alt, number }: Props) {
   const [failed, setFailed] = useState(false);

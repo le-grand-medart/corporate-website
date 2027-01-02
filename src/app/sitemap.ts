@@ -4,7 +4,7 @@ import { divisions } from "@/data/site";
 const BASE_URL = "https://legrandmedart.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticPages = [
+  const pages = [
     "",
     "/about",
     "/divisions",
@@ -18,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources",
   ];
 
-  const staticRoutes: MetadataRoute.Sitemap = staticPages.map((page) => ({
+  const staticRoutes: MetadataRoute.Sitemap = pages.map((page) => ({
     url: `${BASE_URL}${page}`,
     lastModified: new Date(),
     changeFrequency: "monthly",

@@ -61,7 +61,7 @@ export default function Footer() {
         </div>
 
         <div className="footer__bottom">
-          <span>© 2026 {brand.legalName}. All rights reserved.</span>
+          <span>© 2027 {brand.legalName}. All rights reserved.</span>
           <span>
             {brand.postalAddress} · Tel: {brand.phone} · {brand.email}
           </span>

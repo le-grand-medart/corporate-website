@@ -26,8 +26,10 @@ export default function PartnersPage() {
           <span className="eyebrow">Building Strategic Relationships</span>
           <h1>Our Partners and Collaborators.</h1>
           <p className="lede" style={{ marginTop: 12 }}>
-            Partnerships are central to our institutional development, innovation and
-            sustainable impact.
+            Partnerships are central to our institutional development, innovation and sustainable
+            impact. We work with hospitals, diagnostic networks, airlines, assistance companies,
+            schools, universities, county governments, licensed insurers, development partners
+            and cultural institutions.
           </p>
         </div>
       </section>
@@ -54,18 +56,24 @@ export default function PartnersPage() {
           </div>
           <div className="grid grid--2">
             {[
-              "Joint projects",
-              "Institutional development",
-              "Professional collaboration",
-              "Knowledge exchange",
-              "Innovation",
-              "Community initiatives",
-              "Long‑term strategic relationships",
+              { t: "Joint projects", d: "Co-designed healthcare, training, wellness, finance and community programmes." },
+              { t: "Institutional development", d: "Capacity building, accreditation support and shared institutional standards." },
+              { t: "Professional collaboration", d: "Clinical, technical, educational and creative partnerships." },
+              { t: "Knowledge exchange", d: "Research, evaluation, data sharing and best-practice exchange." },
+              { t: "Innovation", d: "Digital health, automation, creative media and enterprise solutions." },
+              { t: "Community initiatives", d: "Screening camps, school health, agribusiness and field outreach." },
+              { t: "Long‑term strategic relationships", d: "Structured multi-year agreements with clear governance and reporting." },
             ].map((item) => (
-              <div key={item} className="card">
-                <h3 className="card__title" style={{ fontSize: "0.95rem" }}>{item}</h3>
+              <div key={item.t} className="card">
+                <h3 className="card__title" style={{ fontSize: "0.95rem" }}>{item.t}</h3>
+                <p className="card__text">{item.d}</p>
               </div>
             ))}
+          </div>
+          <div style={{ marginTop: 28 }}>
+            <Link href="/contact" className="btn-vivid btn-vivid--purple">
+              Submit a partnership enquiry →
+            </Link>
           </div>
         </div>
       </section>

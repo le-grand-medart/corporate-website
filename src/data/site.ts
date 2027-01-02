@@ -24,12 +24,30 @@ export const brand = {
     "Learning",
     "Impact",
   ],
+  valueDefinitions: [
+    { name: "Excellence", desc: "We set high standards across every division, measure outcomes honestly, and continuously improve our clinical, educational, commercial and community services." },
+    { name: "Integrity", desc: "We act honestly, transparently and accountably. Every donor shilling, client payment and institutional decision is handled with clear governance and record-keeping." },
+    { name: "Compassion", desc: "We serve patients, learners, clients and communities with empathy, dignity and respect, recognising the human needs behind every request." },
+    { name: "Innovation", desc: "We apply digital health, creative media, technology systems and enterprise thinking to solve practical problems and move services forward." },
+    { name: "Professionalism", desc: "We deliver competent, licensed, ethical and reliable services through qualified people, clear scopes and approved operating procedures." },
+    { name: "Creativity", desc: "We bring imagination and original thinking to education, communication, arts, media, branding and service design." },
+    { name: "Collaboration", desc: "We work across our ten divisions and with external partners so that expertise is shared and impact is multiplied." },
+    { name: "Accessibility", desc: "We make healthcare, training, language, wellness, finance and development services reachable and inclusive for communities and organisations." },
+    { name: "Learning", desc: "We build knowledge, skills and professional capability through accredited courses, CPD, mentoring and continuous institutional development." },
+    { name: "Impact", desc: "We measure results and focus on lasting change for individuals, families, enterprises, institutions and communities." },
+  ],
   philosophy:
     "10 builds the institution. 11 is the leadership that builds and governs the excellence of its success. 12 protects its future.",
   philosophyDetail:
     "10 is the ten divisions, ten core values and ten founding roles. 11 is the Managing Director and CEO with the partnering directors: the leadership that builds the institution and governs the excellence of its success. 12 is the group-wide insurance and protection pillar.",
+  overview:
+    "LE GRAND MEDART LTD is a Kenyan multidisciplinary institution bringing together ten specialised divisions under one governance, financial and shared-service framework. Our divisions cover healthcare delivery, French language and cultural exchange, corporate occupational wellness, accredited professional education, international aeromedical coordination, professional networking and marketplace enterprise, responsible enterprise finance, arts and creative studios, regional humanitarian and community action, and global sustainable development. We exist to deliver practical, ethical, high-quality services while equipping people with relevant knowledge, building meaningful partnerships and developing specialised institutions that respond to real human and organisational needs across Kenya and the wider region.",
+  whatWeDoDetail:
+    "Through our ten divisions, LE GRAND MEDART provides licensed outpatient and home-based healthcare, telemedicine and chronic care; French language training, DELF/DALF preparation, translation and Le Petit Café cultural experiences; occupational health assessments, workplace wellness and first-aid training; accredited clinical, workplace and aviation short courses and CPD; domestic and international patient transfer coordination and clinical escort services; professional memberships, ethical matchmaking and cyber training through Mosaic Networks; responsible enterprise loans, financial literacy and insurance linkage through Le Grand Finance; stage, music, film, festival and studio productions through Le Grand Artemis and Le Grand Studios; agribusiness, poultry, food processing, connectivity and charitable field delivery through the Regional Humanitarian Action Hub; and donor-funded public health, county contracts, evaluation and sustainability programmes through the Global Sustainable Development Hub.",
   website: "www.legrandmedart.com",
   email: "info@legrandmedart.com",
+  postalAddress: "P.O BOX 7394-00100, Nairobi, Kenya.",
+  phone: "188379949",
   location: "Nairobi, Kenya",
   mottoShort: "Care · Excellence · Innovation",
 };
@@ -112,23 +130,23 @@ export const divisions: Division[] = [
       t: "Improves health outcomes and access.",
     },
     summary:
-      "Outpatient and primary care, diagnostics, pharmacy, home-based and chronic care, wound management, telemedicine and future hospital development.",
+      "Le Grand Healthcare delivers safe, ethical and accessible outpatient and primary care, diagnostics, licensed pharmacy services, home-based nursing, chronic disease and wound management, telemedicine, electronic medical records, community screening and patient education. It also prepares future hospital development under approved clinical governance.",
     mandate:
-      "To deliver safe, ethical and accessible healthcare through licensed facilities, clinical governance and continuous patient education.",
+      "To deliver safe, ethical and accessible healthcare through licensed facilities, clinical governance, compliance registers and continuous patient education across clinic, home and digital settings.",
     objectives: [
-      "Provide licensed outpatient, primary, home-based and chronic care.",
-      "Maintain clinical governance, patient safety and compliance registers.",
-      "Expand telemedicine, electronic records and digital health access.",
-      "Build community preventive, screening and health education programmes.",
+      "Provide licensed outpatient, primary, home-based and chronic disease care with clear clinical protocols.",
+      "Maintain clinical governance, patient safety records, drug licensing and facility compliance registers.",
+      "Expand telemedicine, electronic medical records and remote monitoring to improve access.",
+      "Build community preventive care, screening camps and school health education programmes.",
     ],
-    vision: "Quality care that makes sense to every patient and reaches communities beyond the clinic walls.",
-    mission: "To apply clinical knowledge within approved standards and improve health outcomes through accessible, dignified care.",
-    tags: ["Outpatient", "Home care", "Telemedicine", "Pharmacy"],
+    vision: "Quality care that makes sense to every patient and reaches communities beyond the clinic walls through compassionate, licensed and accountable medical services.",
+    mission: "To apply clinical knowledge within approved standards and improve health outcomes through accessible, dignified, affordable and well-governed care.",
+    tags: ["Outpatient", "Home care", "Telemedicine", "Pharmacy", "Screening"],
     activities: [
-      "Outpatient consultations and diagnostics",
-      "Home-based nursing and chronic disease management",
-      "Telemedicine and electronic medical records",
-      "Community screening and patient health education",
+      "Outpatient consultations, primary care and specialist referral coordination",
+      "Home-based nursing, chronic disease management and chronic wound care",
+      "Telemedicine consultations, electronic records and remote monitoring pilots",
+      "Community screening camps, school health checks and patient education",
     ],
     income: [
       { stream: "Patient fees", how: "Consultations, diagnostics, procedures and pharmacy paid at point of care", basis: "Per service", payer: "Patients, cash or mobile money" },
@@ -143,60 +161,60 @@ export const divisions: Division[] = [
       {
         group: "Outpatient and primary care",
         services: [
-          { name: "General outpatient care", desc: "Walk-in and scheduled care for common illnesses and conditions" },
-          { name: "Primary healthcare", desc: "Continuous first-contact care for individuals and families" },
-          { name: "Medical consultations", desc: "Doctor-led assessment, diagnosis and treatment planning" },
-          { name: "Diagnostics", desc: "In-house and referred tests with clinician interpretation" },
-          { name: "Pharmacy", desc: "Dispensing of prescribed and over-the-counter medicines under licence" },
-          { name: "Preventive healthcare", desc: "Immunisation, screening and routine health checks" },
-          { name: "Specialist referrals", desc: "Onward referral with records shared under patient consent" },
+          { name: "General outpatient care", desc: "Walk-in and scheduled care for common illnesses, minor procedures and follow-up reviews." },
+          { name: "Primary healthcare", desc: "Continuous first-contact care for individuals and families, including health risk checks." },
+          { name: "Medical consultations", desc: "Doctor-led assessment, diagnosis, treatment planning and referral where needed." },
+          { name: "Diagnostics", desc: "In-house and referred laboratory tests interpreted by qualified clinicians." },
+          { name: "Pharmacy", desc: "Dispensing of prescribed and over-the-counter medicines under valid pharmacy licensing." },
+          { name: "Preventive healthcare", desc: "Immunisation guidance, routine screening, lifestyle advice and wellness checks." },
+          { name: "Specialist referrals", desc: "Onward referral coordination with patient consent and shared clinical records." },
         ],
       },
       {
         group: "Home, chronic and wound care",
         services: [
-          { name: "Home-based care", desc: "Nursing and clinical care delivered at the patient's home" },
-          { name: "Chronic disease management", desc: "Ongoing care plans for conditions such as diabetes and hypertension" },
-          { name: "Chronic wound management", desc: "Dressing, monitoring and healing plans for chronic wounds" },
-          { name: "Post-operative home care", desc: "Wound, drain and mobility care after discharge" },
-          { name: "Palliative and supportive care", desc: "Comfort, symptom control and family support" },
+          { name: "Home-based care", desc: "Nursing and clinical support delivered at the patient's home with clear care plans." },
+          { name: "Chronic disease management", desc: "Structured follow-up for conditions such as diabetes, hypertension and asthma." },
+          { name: "Chronic wound management", desc: "Dressing, infection monitoring and healing plans for slow-healing wounds." },
+          { name: "Post-operative home care", desc: "Wound care, drain management, mobility support and recovery monitoring after discharge." },
+          { name: "Palliative and supportive care", desc: "Comfort care, symptom relief and practical support for patients and families." },
         ],
       },
       {
-        group: "Growth services (Digital health & telemedicine)",
+        group: "Digital health & telemedicine",
         services: [
-          { name: "Telemedicine", desc: "Remote consultations by video, phone or secure messaging" },
-          { name: "Electronic medical records", desc: "Secure records with access control and audit trails" },
-          { name: "Remote monitoring pilots", desc: "Blood pressure and glucose tracking with clinician review" },
-          { name: "Future hospital development", desc: "Planning of a hospital facility, subject to approvals" },
+          { name: "Telemedicine", desc: "Remote consultations by video, phone or secure messaging with documented advice." },
+          { name: "Electronic medical records", desc: "Secure patient records with access control, audit trails and confidentiality safeguards." },
+          { name: "Remote monitoring pilots", desc: "Blood pressure and glucose tracking with scheduled clinician review." },
+          { name: "Future hospital development", desc: "Planning and partnerships for a future hospital facility, subject to approvals." },
         ],
       },
       {
         group: "Health education & patient experience",
         services: [
-          { name: "French for healthcare", desc: "French language training for clinicians and health workers" },
-          { name: "The Le Grand Explanation", desc: "Plain-language explanation of diagnosis and treatment at every visit" },
-          { name: "Patient Education Studio", desc: "Visual anatomy, models and digital illustrations for patients" },
-          { name: "Community screening camps", desc: "Blood pressure, glucose and BMI screening with referral" },
-          { name: "School health programmes", desc: "Health checks and education for learners, with schools" },
+          { name: "French for healthcare", desc: "French language training tailored for clinicians, nurses and health workers." },
+          { name: "The Le Grand Explanation", desc: "Plain-language explanation of diagnosis, medication and treatment at every visit." },
+          { name: "Patient Education Studio", desc: "Visual anatomy, models and digital illustrations to help patients understand care." },
+          { name: "Community screening camps", desc: "Blood pressure, glucose and BMI screening with clear referral pathways." },
+          { name: "School health programmes", desc: "Health checks and education delivered with schools and parents." },
         ],
       },
     ],
     projects: [
-      { title: "Community Screening Programme", status: "ongoing", desc: "Blood pressure, glucose and BMI screening with referral pathways." },
-      { title: "Telemedicine Pilot", status: "planned", desc: "Remote consultations for underserved areas." },
+      { title: "Community Screening Programme", status: "ongoing", desc: "Blood pressure, glucose and BMI screening camps with clear referral pathways into licensed care." },
+      { title: "Telemedicine Pilot", status: "planned", desc: "Remote consultations and follow-up for underserved communities." },
     ],
     partnerships: ["Accredited diagnostic laboratories", "Hospital and specialist referral networks", "Schools and corporate employers"],
     gallery: getDivisionGallery("healthcare"),
     roles: [
-      { role: "Director, Le Grand Healthcare", desc: "Sets clinical strategy; approves service launches; holds clinical accountability; reports weekly to the Managing Director" },
-      { role: "Medical Director", desc: "Approves diagnoses and treatment protocols; supervises doctors; leads clinical audit" },
-      { role: "Nursing Services Manager", desc: "Manages nursing rosters; supervises home and facility nurses" },
-      { role: "Pharmacy and Supplies Lead", desc: "Manages the pharmacy licence, dispensing, procurement and cold chain" },
-      { role: "Home and Chronic Care Lead", desc: "Runs home-based, chronic and wound care programmes" },
-      { role: "Digital Health and Telemedicine Lead", desc: "Runs telemedicine and records; ensures data protection" },
-      { role: "Clinical Quality and Compliance Officer", desc: "Maintains the compliance register; prepares for inspections" },
-      { role: "Divisional Finance and Billing Officer", desc: "Manages billing, claims and receivables; reports to Group Finance" },
+      { role: "Director, Le Grand Healthcare", desc: "Sets clinical strategy; approves service launches; holds clinical accountability; reports weekly to the Managing Director & CEO." },
+      { role: "Medical Director", desc: "Approves diagnoses and treatment protocols; supervises doctors; leads clinical audit." },
+      { role: "Nursing Services Manager", desc: "Manages nursing rosters, clinical supervision and home/facility nurse quality." },
+      { role: "Pharmacy and Supplies Lead", desc: "Manages pharmacy licensing, dispensing, procurement and cold chain." },
+      { role: "Home and Chronic Care Lead", desc: "Runs home-based, chronic disease and wound care programmes." },
+      { role: "Digital Health and Telemedicine Lead", desc: "Runs telemedicine, electronic records and data protection compliance." },
+      { role: "Clinical Quality and Compliance Officer", desc: "Maintains compliance registers and prepares facilities for inspections." },
+      { role: "Divisional Finance and Billing Officer", desc: "Manages billing, insurance claims and receivables; reports to Group Finance." },
     ],
     opportunities: [
       "Health insurance and hospital networks",
@@ -226,23 +244,23 @@ export const divisions: Division[] = [
       t: "Opens education, work and travel to learners.",
     },
     summary:
-      "French language training, DELF/DALF examination preparation, translation and interpretation, cultural exchange, Le Petit Café, and French-language arts and entertainment.",
+      "Français Connect Kenya provides structured French language training from beginner to advanced levels, corporate and professional French courses, DELF and DALF examination preparation, professional translation and interpretation, conversation clubs, cultural immersion, Le Petit Café hospitality experiences, and French-language drama, music, film and entertainment.",
     mandate:
-      "To deliver recognised French language education, professional translation and cultural exchange while maintaining academic standards and confidentiality.",
+      "To deliver recognised French language education, professional translation and cultural exchange while maintaining academic standards, confidentiality and vibrant cultural experiences.",
     objectives: [
-      "Deliver structured French courses and DELF/DALF pathways.",
-      "Provide corporate, professional and school language contracts.",
-      "Offer certified translation and interpretation services.",
+      "Deliver structured French courses and DELF/DALF pathways with clear academic assessment.",
+      "Provide corporate, professional, aviation, hospitality and school language contracts.",
+      "Offer certified translation and interpretation services for institutions and events.",
       "Host cultural immersion, conversation clubs and Le Petit Café events.",
     ],
-    vision: "Making French language and Francophone culture a practical gateway for careers, education and travel.",
-    mission: "To teach to recognised standards, connect cultures and create real-world opportunities for learners.",
-    tags: ["Language training", "DELF / DALF", "Translation", "Le Petit Café"],
+    vision: "Making French language and Francophone culture a practical gateway for careers, education, travel and cultural appreciation.",
+    mission: "To teach to recognised standards, connect cultures and create real-world opportunities for learners, clients and partners.",
+    tags: ["Language training", "DELF / DALF", "Translation", "Le Petit Café", "Arts"],
     activities: [
-      "French language training and corporate courses",
-      "DELF and DALF examination preparation",
-      "Translation and interpretation services",
-      "Conversation clubs, cultural events and Le Petit Café",
+      "French language training, school programmes and corporate courses",
+      "DELF and DALF examination preparation and academic assessment",
+      "English-French translation, interpretation and confidentiality management",
+      "Conversation clubs, Le Petit Café events and French cultural performances",
     ],
     income: [
       { stream: "Tuition and course fees", how: "Fees for courses, term intakes and programmes", basis: "Per course or term", payer: "Learners and parents" },
@@ -256,42 +274,42 @@ export const divisions: Division[] = [
       {
         group: "French language training",
         services: [
-          { name: "French language training", desc: "Structured courses from beginner to advanced levels" },
-          { name: "Corporate French", desc: "Tailored French for company staff" },
-          { name: "French for professionals", desc: "Role-specific French for aviation, hospitality and other sectors" },
-          { name: "Online tutoring", desc: "Live remote lessons with qualified tutors" },
-          { name: "French for schools", desc: "Curriculum-aligned French for schools" },
-          { name: "School and community French programmes", desc: "Open programmes for children and adults" },
+          { name: "French language training", desc: "Structured beginner to advanced courses with progress assessment." },
+          { name: "Corporate French", desc: "Tailored French courses for company teams and front-line staff." },
+          { name: "French for professionals", desc: "Role-specific French for aviation, hospitality, healthcare and administration." },
+          { name: "Online tutoring", desc: "Live remote lessons with qualified French tutors." },
+          { name: "French for schools", desc: "Curriculum-aligned French programmes for schools." },
+          { name: "School and community French programmes", desc: "Open programmes for children, youth and adults." },
         ],
       },
       {
         group: "Examinations",
         services: [
-          { name: "DELF preparation", desc: "Preparation for the DELF diplomas" },
-          { name: "DALF preparation", desc: "Preparation for the DALF diplomas" },
+          { name: "DELF preparation", desc: "Targeted preparation for DELF diploma assessments." },
+          { name: "DALF preparation", desc: "Advanced preparation for DALF diploma assessments." },
         ],
       },
       {
         group: "Translation and interpretation",
         services: [
-          { name: "Translation", desc: "English-French and French-English documents" },
-          { name: "Interpretation", desc: "Spoken interpretation for meetings, events and consultations" },
+          { name: "Translation", desc: "English–French and French–English document translation with quality checks." },
+          { name: "Interpretation", desc: "Spoken interpretation for meetings, conferences, events and consultations." },
         ],
       },
       {
         group: "Culture, café and conversation",
         services: [
-          { name: "Conversation clubs", desc: "Regular speaking sessions for learners" },
-          { name: "Cultural immersion", desc: "Immersive experiences of French culture" },
-          { name: "Le Petit Café", desc: "Café and lounge space for French conversation and events, part of this division" },
+          { name: "Conversation clubs", desc: "Regular speaking practice sessions for learners at all levels." },
+          { name: "Cultural immersion", desc: "Immersive French cultural activities, film afternoons and themed evenings." },
+          { name: "Le Petit Café", desc: "Café and lounge space for French conversation, events and community gatherings, part of this division." },
         ],
       },
       {
         group: "French drama, music, film and entertainment",
         services: [
-          { name: "French drama and music training", desc: "Acting, singing and music in French" },
-          { name: "French films", desc: "Screenings and productions in French" },
-          { name: "French entertainment", desc: "Francophone shows and events" },
+          { name: "French drama and music training", desc: "Acting, singing and music training in French." },
+          { name: "French films", desc: "Screenings, discussions and productions in French." },
+          { name: "French entertainment", desc: "Francophone shows, cultural showcases and events." },
         ],
       },
     ],
@@ -302,14 +320,14 @@ export const divisions: Division[] = [
     partnerships: ["Schools and universities", "Aviation and hospitality employers", "Francophone cultural institutions"],
     gallery: getDivisionGallery("francais-connect"),
     roles: [
-      { role: "Director, Français Connect Kenya", desc: "Leads division strategy; approves programmes; keeps the French standard; reports weekly to the Managing Director" },
-      { role: "Academic Director", desc: "Designs curricula; sets level standards; approves assessment" },
-      { role: "Lead French Teacher", desc: "Plans lessons, trains teachers and supports learners' progress" },
-      { role: "Translation and Interpretation Coordinator", desc: "Assigns translators; checks quality; protects confidentiality" },
-      { role: "Examination Coordinator", desc: "Manages DELF and DALF registrations and exam dates" },
-      { role: "Le Petit Café Manager", desc: "Runs the café and events; sets food safety standards" },
-      { role: "Cultural Programmes Coordinator", desc: "Plans conversation clubs, film afternoons and cultural events" },
-      { role: "Divisional Finance Officer", desc: "Manages fees and receivables; reports to Group Finance" },
+      { role: "Director, Français Connect Kenya", desc: "Leads division strategy; approves programmes; maintains French standards; reports weekly to the Managing Director & CEO." },
+      { role: "Academic Director", desc: "Designs curricula; sets level standards; approves assessments." },
+      { role: "Lead French Teacher", desc: "Plans lessons, trains teachers and supports learner progress." },
+      { role: "Translation and Interpretation Coordinator", desc: "Assigns translators; checks quality; protects confidentiality." },
+      { role: "Examination Coordinator", desc: "Manages DELF and DALF registrations, timetables and exam centres." },
+      { role: "Le Petit Café Manager", desc: "Runs the café, events and food safety standards." },
+      { role: "Cultural Programmes Coordinator", desc: "Plans conversation clubs, film afternoons and cultural events." },
+      { role: "Divisional Finance Officer", desc: "Manages fees, receivables and reporting to Group Finance." },
     ],
     opportunities: [
       "Corporate language programmes",
@@ -339,23 +357,23 @@ export const divisions: Division[] = [
       t: "Reduces illness and injury at work.",
     },
     summary:
-      "Occupational health and corporate wellness for employers of all sizes: medical assessments, wellness programmes, safety audits, first aid, emergency preparedness and corporate consultancy.",
+      "Le Grand Corporate Wellness protects workforce health and legal compliance for employers of all sizes. Services include pre-employment and periodic medical assessments, occupational health surveillance, wellness programmes, workplace safety audits, first-aid and emergency preparedness training, HIV testing and counselling, workplace supplies and corporate medical consultancy.",
     mandate:
-      "To protect workforce health and legal compliance through workplace assessments, wellness programmes, safety audits and training.",
+      "To protect workforce health and employer legal compliance through workplace medical assessments, multi-month wellness programmes, safety audits, first-aid certification and practical corporate consultancy.",
     objectives: [
       "Deliver pre-employment, periodic and fitness-for-work medical assessments.",
-      "Run multi-month corporate wellness programmes for employers.",
-      "Provide workplace safety audits and first-aid certification.",
-      "Advise employers on occupational health compliance and emergency preparedness.",
+      "Run multi-month corporate wellness and health education programmes for employers.",
+      "Provide workplace safety audits, first-aid certification and emergency preparedness.",
+      "Advise employers on occupational health compliance and workplace risk reduction.",
     ],
-    vision: "Healthier, safer and more productive workplaces across Kenya and the region.",
-    mission: "To apply occupational health knowledge and practical workplace programmes that reduce illness and injury.",
-    tags: ["Occupational health", "Assessments", "First aid", "Wellness"],
+    vision: "Healthier, safer and more productive workplaces across Kenya and the East African region.",
+    mission: "To apply occupational health knowledge and practical workplace programmes that reduce illness, injury and absenteeism while improving productivity.",
+    tags: ["Occupational health", "Assessments", "First aid", "Wellness", "Safety audits"],
     activities: [
-      "Employee medical assessments and screening",
-      "Workplace wellness and health education programmes",
-      "Safety audits and emergency preparedness",
-      "First-aid training and corporate consultancy",
+      "Employee medical assessments, screening and fitness-for-work checks",
+      "Workplace wellness, health talks and lifestyle education programmes",
+      "Safety audits, risk assessments and emergency preparedness planning",
+      "First-aid certification and corporate medical consultancy",
     ],
     income: [
       { stream: "Monthly corporate retainers", how: "Recurring fees for ongoing occupational health and wellness", basis: "Monthly contract", payer: "Employers" },
@@ -370,19 +388,19 @@ export const divisions: Division[] = [
       {
         group: "Occupational health",
         services: [
-          { name: "Employee medical assessments", desc: "Pre-employment and fitness-for-work assessments" },
-          { name: "Occupational health", desc: "Surveillance and records for hazardous work" },
-          { name: "Medical screenings", desc: "Checks such as blood pressure, glucose and BMI" },
-          { name: "HIV testing and counselling", desc: "Confidential testing with counselling and referral" },
-          { name: "Corporate medical consultancy", desc: "Medical advice to employers on workforce health" },
+          { name: "Employee medical assessments", desc: "Pre-employment, periodic and fitness-for-work medical checks." },
+          { name: "Occupational health surveillance", desc: "Records and health monitoring for hazardous or high-risk work." },
+          { name: "Medical screenings", desc: "Blood pressure, glucose, BMI and general wellness checks." },
+          { name: "HIV testing and counselling", desc: "Confidential testing, counselling and referral services." },
+          { name: "Corporate medical consultancy", desc: "Medical advice to management on workforce health and compliance." },
         ],
       },
       {
         group: "Wellness and health education",
         services: [
-          { name: "Workplace wellness programmes", desc: "Multi-month programmes for employee health" },
-          { name: "Health education", desc: "Talks and materials on health topics" },
-          { name: "First aid and emergency preparedness", desc: "Certified first aid courses and response planning" },
+          { name: "Workplace wellness programmes", desc: "Multi-month programmes covering fitness, nutrition, stress and chronic disease prevention." },
+          { name: "Health education", desc: "Workplace talks, materials and awareness campaigns." },
+          { name: "First aid and emergency preparedness", desc: "Certified first-aid courses, drills and emergency response planning." },
         ],
       },
     ],
@@ -392,10 +410,10 @@ export const divisions: Division[] = [
     partnerships: ["Corporate employers across sectors", "Licensed safety trainers", "Insurance and risk partners"],
     gallery: getDivisionGallery("corporate-wellness"),
     roles: [
-      { role: "Director, Corporate Wellness", desc: "Leads the division; signs client contracts; approves programmes; reports weekly to the Managing Director" },
-      { role: "Occupational Health Lead", desc: "Designs and runs workplace health assessments and surveillance" },
-      { role: "Wellness Programme Manager", desc: "Manages multi-month employer wellness programmes" },
-      { role: "Safety Audit Consultant", desc: "Leads workplace safety audits and compliance advice" },
+      { role: "Director, Corporate Wellness", desc: "Leads the division; signs client contracts; approves programmes; reports weekly to the Managing Director & CEO." },
+      { role: "Occupational Health Lead", desc: "Designs and runs workplace health assessments and surveillance." },
+      { role: "Wellness Programme Manager", desc: "Manages multi-month employer wellness programmes." },
+      { role: "Safety Audit Consultant", desc: "Leads workplace safety audits and compliance advice." },
     ],
     opportunities: [
       "Corporate health retainers",
@@ -422,23 +440,23 @@ export const divisions: Division[] = [
       t: "Raises professional capability in health, workplace and aviation.",
     },
     summary:
-      "Accredited courses and certification in health, workplace and aviation — turning knowledge into verified professional competence.",
+      "Le Grand Institute of Medical & Professional Excellence provides accredited short courses, CPD modules, emergency and first-aid certification, digital health and telemedicine training, occupational health training, aviation medicine awareness and custom institutional in-service training contracts for hospitals, schools and companies.",
     mandate:
-      "To provide accredited, assessment-based training that raises professional competence and career mobility.",
+      "To provide accredited, assessment-based training and continuing professional development that raises competence, career mobility and institutional standards.",
     objectives: [
-      "Deliver accredited medical, clinical and professional courses.",
-      "Maintain credible assessment, CPD records and certification.",
+      "Deliver accredited medical, clinical, workplace and professional courses.",
+      "Maintain credible assessment, CPD records and certification processes.",
       "Partner with hospitals, schools and employers for in-service training.",
       "Expand digital learning and aviation medicine training.",
     ],
-    vision: "A centre of professional excellence equipping health and workplace teams with verified competence.",
-    mission: "To turn knowledge into credible, recognised capability through structured education and assessment.",
-    tags: ["Medical education", "CPD", "Accreditation", "Certification"],
+    vision: "A centre of professional excellence equipping health and workplace teams with verified, recognised competence.",
+    mission: "To turn knowledge into credible, recognised capability through structured education, practical assessment and continuous professional development.",
+    tags: ["Medical education", "CPD", "Accreditation", "Certification", "Aviation training"],
     activities: [
-      "Clinical short courses and CPD modules",
-      "Emergency and first-aid certification",
-      "Digital health, workplace and aviation training",
-      "Institutional in-service training contracts",
+      "Clinical short courses, CPD modules and professional lectures",
+      "Emergency, first-aid and workplace safety certification",
+      "Digital health, telemedicine and aviation medicine training",
+      "Institutional in-service training contracts and custom programmes",
     ],
     income: [
       { stream: "Course and certification fees", how: "Fees for accredited courses and exams", basis: "Per course or exam", payer: "Learners and employers" },
@@ -449,18 +467,18 @@ export const divisions: Division[] = [
       {
         group: "Medical & health training",
         services: [
-          { name: "Clinical short courses", desc: "Practical courses for nurses, clinicians and health workers" },
-          { name: "Continuing professional development (CPD)", desc: "Structured CPD modules and professional lectures" },
-          { name: "Emergency and first aid certification", desc: "Certified first aid and emergency response courses" },
-          { name: "Digital health & telemedicine training", desc: "Skills for remote consultations and health records" },
+          { name: "Clinical short courses", desc: "Practical courses for nurses, clinicians and health workers." },
+          { name: "Continuing professional development (CPD)", desc: "Structured CPD modules, lectures and refresher training." },
+          { name: "Emergency and first aid certification", desc: "Certified first aid, CPR and emergency response courses." },
+          { name: "Digital health & telemedicine training", desc: "Skills for remote consultations, records and health technology." },
         ],
       },
       {
         group: "Workplace & aviation training",
         services: [
-          { name: "Occupational health training", desc: "Workplace health and safety competence courses" },
-          { name: "Aviation medicine awareness", desc: "Aeromedical and aviation safety training" },
-          { name: "Institutional training contracts", desc: "Custom courses delivered for partner institutions" },
+          { name: "Occupational health training", desc: "Workplace health, safety and compliance competence courses." },
+          { name: "Aviation medicine awareness", desc: "Aeromedical and aviation safety awareness training." },
+          { name: "Institutional training contracts", desc: "Custom courses delivered for partner hospitals, schools and companies." },
         ],
       },
     ],
@@ -470,10 +488,10 @@ export const divisions: Division[] = [
     partnerships: ["Hospitals and clinics", "Professional accreditation bodies", "Aviation and workplace training partners"],
     gallery: getDivisionGallery("institute"),
     roles: [
-      { role: "Director, Institute", desc: "Leads training strategy; approves courses; manages accreditation relationships; reports weekly to the Managing Director" },
-      { role: "Academic & Accreditation Lead", desc: "Maintains accreditation and assessment credibility" },
-      { role: "Course Coordinators", desc: "Manage course delivery, trainers and learner progress" },
-      { role: "Assessment & Certification Officer", desc: "Oversees assessment integrity and certificate issuance" },
+      { role: "Director, Institute", desc: "Leads training strategy; approves courses; manages accreditation relationships; reports weekly to the Managing Director & CEO." },
+      { role: "Academic & Accreditation Lead", desc: "Maintains accreditation and assessment credibility." },
+      { role: "Course Coordinators", desc: "Manage course delivery, trainers and learner progress." },
+      { role: "Assessment & Certification Officer", desc: "Oversees assessment integrity and certificate issuance." },
     ],
     opportunities: [
       "Accredited CPD courses for health workers",
@@ -500,23 +518,23 @@ export const divisions: Division[] = [
       t: "Makes international care safer and reachable.",
     },
     summary:
-      "International patient transfers and aviation medicine: transfer coordination, clinical escort services and partnerships with airlines, hospitals and assistance companies.",
+      "Le Grand Aeromedical International coordinates safe domestic and international patient transfers, clinical escort services, medical clearance and fitness-to-fly checks, and partnerships with airlines, receiving hospitals, air ambulance operators and medical assistance companies.",
     mandate:
-      "To coordinate safe domestic and international patient transfers under aviation, clinical and patient-safety rules.",
+      "To coordinate safe domestic and international patient transfers under strict aviation, clinical and patient-safety rules.",
     objectives: [
-      "Coordinate international and regional patient transfers.",
-      "Provide qualified clinical escort services during travel.",
+      "Coordinate international and regional patient transfers end to end.",
+      "Provide qualified clinical escort services during air and ground travel.",
       "Maintain aviation, clinical and patient-safety compliance.",
-      "Build durable airline, hospital and assistance company partnerships.",
+      "Build durable airline, hospital, insurer and assistance company partnerships.",
     ],
     vision: "Making international care safer, smoother and reachable for patients across borders.",
-    mission: "To apply clinical knowledge and aviation coordination standards to patient mobility.",
-    tags: ["Air ambulance", "Escort", "Transfer coordination"],
+    mission: "To apply clinical knowledge and aviation coordination standards to patient mobility, ensuring dignity and safety at every stage of travel.",
+    tags: ["Air ambulance", "Escort", "Transfer coordination", "Aviation medicine"],
     activities: [
-      "International transfer coordination",
-      "Clinical escort services",
-      "Aviation and hospital partnership management",
-      "Medical clearance and fitness-to-fly checks",
+      "International and regional patient transfer coordination",
+      "Clinical escort services by qualified medical escorts",
+      "Aviation, hospital and assistance company partnership management",
+      "Medical clearance and fitness-to-fly safety checks",
     ],
     income: [
       { stream: "Per-transfer coordination fees", how: "Coordination of patient transfers and logistics", basis: "Per case", payer: "Families, insurers and assistance companies" },
@@ -527,10 +545,10 @@ export const divisions: Division[] = [
       {
         group: "Patient mobility & aviation medicine",
         services: [
-          { name: "International transfer coordination", desc: "End-to-end planning for domestic and international patient transfers" },
-          { name: "Clinical escort services", desc: "Qualified medical escorts during air or ground transport" },
-          { name: "Aviation and hospital partnerships", desc: "Coordinated pathways with airlines, hospitals and assistance companies" },
-          { name: "Medical clearance and safety checks", desc: "Fitness-to-fly and aviation safety protocols" },
+          { name: "International transfer coordination", desc: "End-to-end planning for domestic and international patient transfers including ground and air legs." },
+          { name: "Clinical escort services", desc: "Qualified medical escorts providing monitoring and care during transport." },
+          { name: "Aviation and hospital partnerships", desc: "Coordinated pathways with airlines, receiving hospitals and assistance companies." },
+          { name: "Medical clearance and safety checks", desc: "Fitness-to-fly assessment and aviation safety protocol compliance." },
         ],
       },
     ],
@@ -540,9 +558,9 @@ export const divisions: Division[] = [
     partnerships: ["Airlines and air ambulance operators", "Receiving and referring hospitals", "Medical assistance companies and insurers"],
     gallery: getDivisionGallery("aeromedical"),
     roles: [
-      { role: "Director, Aeromedical International", desc: "Leads strategy; approves transfer protocols; manages aviation and hospital partnerships; reports weekly to the Managing Director" },
-      { role: "Transfer Coordination Lead", desc: "Manages each transfer case, logistics and partner communication" },
-      { role: "Clinical Escort Lead", desc: "Assigns and supervises medical escorts" },
+      { role: "Director, Aeromedical International", desc: "Leads strategy; approves transfer protocols; manages aviation and hospital partnerships; reports weekly to the Managing Director & CEO." },
+      { role: "Transfer Coordination Lead", desc: "Manages each transfer case, logistics and partner communication." },
+      { role: "Clinical Escort Lead", desc: "Assigns and supervises qualified medical escorts." },
     ],
     opportunities: [
       "Insurer and assistance company partnerships",
@@ -569,23 +587,23 @@ export const divisions: Division[] = [
       t: "Builds a trusted professional community that sustains itself.",
     },
     summary:
-      "Professional networking, enterprise and business development: memberships, ethical matchmaking and listings, marketplace with disclosed commissions, and cyber training.",
+      "Mosaic Networks is a commercial professional network providing memberships for professionals and enterprises, ethical vetting, matchmaking and provider listings, a transparent marketplace with disclosed commissions, and practical cyber awareness and security training.",
     mandate:
-      "To build a trusted commercial professional network with transparent matchmaking, marketplace rules and enterprise development.",
+      "To build a trusted commercial professional network with transparent matchmaking, marketplace rules, provider vetting and enterprise development.",
     objectives: [
       "Grow professional and enterprise memberships.",
       "Run ethical vetting, matchmaking and provider listings.",
       "Operate a transparent marketplace with disclosed commissions.",
-      "Deliver practical cyber awareness training.",
+      "Deliver practical cyber awareness training for members and SMEs.",
     ],
-    vision: "A trusted professional community connecting people to real work and business opportunities.",
-    mission: "To sustain a lawful, transparent and commercially viable professional network.",
+    vision: "A trusted professional community connecting people to real work, partnerships and business opportunities.",
+    mission: "To sustain a lawful, transparent and commercially viable professional network supported by ethical matchmaking and cyber safety.",
     tags: ["Professional network", "Membership", "Marketplace", "Cyber training"],
     activities: [
-      "Member onboarding and professional community events",
-      "Provider vetting, matchmaking and listings",
+      "Member onboarding, vetting and professional community events",
+      "Provider vetting, ethical matchmaking and listings",
       "Disclosed-commission marketplace transactions",
-      "Cyber awareness and security training",
+      "Cyber awareness and security training for members and enterprises",
     ],
     income: [
       { stream: "Professional and business memberships", how: "Annual or monthly membership fees", basis: "Annual or monthly", payer: "Professionals and businesses" },
@@ -597,10 +615,10 @@ export const divisions: Division[] = [
       {
         group: "Network, marketplace & training",
         services: [
-          { name: "Professional memberships", desc: "Membership tiers for professionals and enterprises" },
-          { name: "Ethical matchmaking & listings", desc: "Vetted professional connections and provider listings" },
-          { name: "Marketplace with disclosed commissions", desc: "Transparent commercial marketplace with clear terms" },
-          { name: "Cyber training", desc: "Practical cyber awareness and security training for members" },
+          { name: "Professional memberships", desc: "Membership tiers for professionals, consultants and enterprises." },
+          { name: "Ethical matchmaking & listings", desc: "Vetted professional connections, referrals and provider listings." },
+          { name: "Marketplace with disclosed commissions", desc: "Transparent commercial marketplace with clear terms and disclosed fees." },
+          { name: "Cyber training", desc: "Practical cyber awareness, data safety and security training." },
         ],
       },
     ],
@@ -610,9 +628,9 @@ export const divisions: Division[] = [
     partnerships: ["SME associations", "Professional bodies", "Cyber security training providers"],
     gallery: getDivisionGallery("mosaic-networks"),
     roles: [
-      { role: "Director, Mosaic Networks", desc: "Leads membership strategy; approves listings and provider vetting; manages revenue and partnerships; reports weekly to the Managing Director" },
-      { role: "Membership & Community Manager", desc: "Runs member onboarding and community activities" },
-      { role: "Marketplace & Vetting Officer", desc: "Vets providers, listings and marketplace compliance" },
+      { role: "Director, Mosaic Networks", desc: "Leads membership strategy; approves listings and provider vetting; manages revenue and partnerships; reports weekly to the Managing Director & CEO." },
+      { role: "Membership & Community Manager", desc: "Runs member onboarding and community activities." },
+      { role: "Marketplace & Vetting Officer", desc: "Vets providers, listings and marketplace compliance." },
     ],
     opportunities: [
       "Professional membership growth",
@@ -639,20 +657,20 @@ export const divisions: Division[] = [
       t: "Grows small enterprises into employers.",
     },
     summary:
-      "Financial inclusion and enterprise financing — responsible loans, financial literacy programmes and insurance linkage — growing small enterprises into employers.",
+      "Le Grand Finance provides responsible enterprise loans within regulatory limits, financial literacy and business readiness programmes, and linkage to licensed insurance and finance partners, helping small enterprises grow into sustainable employers.",
     mandate:
-      "To provide responsible financial access, enterprise loans and financial literacy that grow small enterprises into employers.",
+      "To provide responsible financial access, enterprise loans and financial literacy that grow small enterprises into employers while protecting client trust.",
     objectives: [
       "Lend responsibly within the approved licence and credit policy.",
       "Deliver practical financial literacy and enterprise readiness programmes.",
       "Link borrowers and enterprises to licensed insurance and finance partners.",
     ],
     vision: "Responsible enterprise finance that turns small businesses into sustainable employers.",
-    mission: "To grow enterprise finance within the regulatory framework while protecting client funds and trust.",
+    mission: "To grow enterprise finance within the regulatory framework while protecting client funds and institutional trust.",
     tags: ["Enterprise finance", "Financial literacy", "Insurance linkage"],
     activities: [
-      "Enterprise loan assessment and disbursement",
-      "Financial literacy and business training programmes",
+      "Enterprise loan assessment, approval and disbursement",
+      "Financial literacy, record-keeping and business training programmes",
       "Insurance and partner linkage referrals",
     ],
     income: [
@@ -664,9 +682,9 @@ export const divisions: Division[] = [
       {
         group: "Enterprise finance",
         services: [
-          { name: "Responsible business loans", desc: "Lending to small enterprises within regulatory limits" },
-          { name: "Financial literacy programmes", desc: "Practical money, records and business skills for borrowers" },
-          { name: "Insurance and partner linkage", desc: "Connecting enterprises to licensed insurance and finance partners" },
+          { name: "Responsible business loans", desc: "Lending to small enterprises within regulatory limits and credit policy." },
+          { name: "Financial literacy programmes", desc: "Practical money management, bookkeeping and business skills for borrowers." },
+          { name: "Insurance and partner linkage", desc: "Connecting enterprises to licensed insurance and finance partners." },
         ],
       },
     ],
@@ -676,9 +694,9 @@ export const divisions: Division[] = [
     partnerships: ["Licensed insurers", "Business development partners", "SME groups and cooperatives"],
     gallery: getDivisionGallery("finance"),
     roles: [
-      { role: "Director, Le Grand Finance", desc: "Leads the division; approves credit policy; oversees the licence route; reports weekly to the Managing Director" },
-      { role: "Credit & Risk Officer", desc: "Assesses loan applications and portfolio risk" },
-      { role: "Financial Literacy Lead", desc: "Runs financial literacy programmes for borrowers" },
+      { role: "Director, Le Grand Finance", desc: "Leads the division; approves credit policy; oversees the licence route; reports weekly to the Managing Director & CEO." },
+      { role: "Credit & Risk Officer", desc: "Assesses loan applications and portfolio risk." },
+      { role: "Financial Literacy Lead", desc: "Runs financial literacy programmes for borrowers." },
     ],
     opportunities: [
       "Small enterprise lending",
@@ -706,21 +724,21 @@ export const divisions: Division[] = [
       t: "Builds cultural pride and creative careers.",
     },
     summary:
-      "Arts, culture, creative industries and entertainment — productions, festivals, Le Grand Studios, sponsorships and commissioned events.",
+      "Le Grand Artemis develops arts, culture, creative industries and entertainment — stage, music, film, festivals, showcases, commissioned productions, sponsorships and media production through Le Grand Studios.",
     mandate:
-      "To develop cultural productions and creative services that respect performers, rights and audiences while building creative careers.",
+      "To develop cultural productions and creative services that respect performers, intellectual property and audiences while building creative careers.",
     objectives: [
       "Produce stage, music, film and cultural events.",
       "Grow Le Grand Studios for commissioned media and production.",
       "Manage sponsorships, cultural partnerships and commissioned productions.",
     ],
     vision: "Building cultural pride and creative careers through public arts and Le Grand Studios.",
-    mission: "To apply creative arts to public life with respect for performers, rights and audiences.",
+    mission: "To apply creative arts to public life with respect for performers, rights and audiences while creating professional opportunities.",
     tags: ["Productions", "Le Grand Studios", "Festivals", "Sponsorship"],
     activities: [
       "Stage, music and cultural productions",
-      "Le Grand Studios media production",
-      "Festivals, showcases and commissioned events",
+      "Le Grand Studios media production and commissioning",
+      "Festivals, showcases and corporate cultural events",
     ],
     income: [
       { stream: "Ticket sales", how: "Admissions to shows and festivals", basis: "Per show or festival", payer: "Audiences" },
@@ -731,10 +749,10 @@ export const divisions: Division[] = [
       {
         group: "Creative arts & Le Grand Studios",
         services: [
-          { name: "Productions and events", desc: "Stage, music and cultural productions" },
-          { name: "Le Grand Studios", desc: "Creative production studio within Division 8" },
-          { name: "Festivals and showcases", desc: "Public festivals and creative showcases" },
-          { name: "Commissioned creative work", desc: "Events, media and productions commissioned by partners" },
+          { name: "Productions and events", desc: "Stage, music, dance and cultural productions." },
+          { name: "Le Grand Studios", desc: "Creative production studio within Division 8 for media and commissioned work." },
+          { name: "Festivals and showcases", desc: "Public festivals, showcases and cultural celebrations." },
+          { name: "Commissioned creative work", desc: "Events, media, photography and productions commissioned by partners." },
         ],
       },
     ],
@@ -744,9 +762,9 @@ export const divisions: Division[] = [
     partnerships: ["Cultural institutions", "Corporate sponsors", "Performing arts groups"],
     gallery: getDivisionGallery("artemis"),
     roles: [
-      { role: "Director, Le Grand Artemis", desc: "Leads strategy; approves productions; manages budgets and sponsors; reports weekly to the Managing Director" },
-      { role: "Creative Producer", desc: "Manages productions and events" },
-      { role: "Studio Lead (Le Grand Studios)", desc: "Runs studio operations and commissioned work" },
+      { role: "Director, Le Grand Artemis", desc: "Leads strategy; approves productions; manages budgets and sponsors; reports weekly to the Managing Director & CEO." },
+      { role: "Creative Producer", desc: "Manages productions and cultural events." },
+      { role: "Studio Lead (Le Grand Studios)", desc: "Runs studio operations and commissioned work." },
     ],
     opportunities: [
       "Cultural festivals and productions",
@@ -773,20 +791,20 @@ export const divisions: Division[] = [
       t: "Builds resilient communities and productive enterprise.",
     },
     summary:
-      "Humanitarian assistance and community development — agribusiness, poultry and food produce, processing contracts, connectivity services and charitable programmes.",
+      "The Regional Humanitarian Action Hub delivers community development and humanitarian field programmes — agribusiness, poultry, food produce, processing contracts, community connectivity services and charitable programmes — with strict ring-fencing of donor and restricted public-benefit funds.",
     mandate:
-      "To deliver humanitarian field programmes and productive community enterprise while keeping every donor and public-benefit shilling accounted for.",
+      "To deliver humanitarian field programmes and productive community enterprise while keeping every donor and public-benefit shilling fully accounted for.",
     objectives: [
       "Run agribusiness, poultry and food processing initiatives.",
       "Deliver community connectivity and charitable field programmes.",
-      "Ring-fence donor and restricted public-benefit funds.",
+      "Ring-fence donor and restricted public-benefit funds in separate accounts.",
     ],
-    vision: "Resilient communities built through accountable humanitarian action and productive enterprise.",
-    mission: "To apply field delivery and development finance to real community need.",
+    vision: "Resilient communities built through accountable humanitarian action and productive local enterprise.",
+    mission: "To apply field delivery and development finance to real community need while protecting donor and public trust.",
     tags: ["Humanitarian action", "Agribusiness", "Community development"],
     activities: [
       "Farm, poultry and food produce initiatives",
-      "Agribusiness and processing contracts",
+      "Agribusiness and food processing contracts",
       "Community connectivity services",
       "Charitable and humanitarian field programmes",
     ],
@@ -800,10 +818,10 @@ export const divisions: Division[] = [
       {
         group: "Humanitarian & community development",
         services: [
-          { name: "Agribusiness and poultry", desc: "Farm, poultry and food produce programmes" },
-          { name: "Processing contracts", desc: "Food processing and value addition" },
-          { name: "Connectivity services", desc: "Community connectivity projects" },
-          { name: "Charitable community programmes", desc: "Community and humanitarian field projects" },
+          { name: "Agribusiness and poultry", desc: "Farm, poultry and food produce programmes supporting local livelihoods." },
+          { name: "Processing contracts", desc: "Food processing, packaging and value addition." },
+          { name: "Connectivity services", desc: "Community connectivity projects and digital access." },
+          { name: "Charitable community programmes", desc: "Community and humanitarian field projects run with accountability." },
         ],
       },
     ],
@@ -813,9 +831,9 @@ export const divisions: Division[] = [
     partnerships: ["County governments", "Development partners", "Community-based organisations"],
     gallery: getDivisionGallery("humanitarian-hub"),
     roles: [
-      { role: "Director in charge, Division 9", desc: "Oversees finance, procurement and donor accountability; approves field budgets; reports weekly to the Managing Director" },
-      { role: "Programme Leads", desc: "Run field programmes when appointed" },
-      { role: "Field Finance Officer", desc: "Tracks restricted funds and field budgets" },
+      { role: "Director in charge, Division 9", desc: "Oversees finance, procurement and donor accountability; approves field budgets; reports weekly to the Managing Director & CEO." },
+      { role: "Programme Leads", desc: "Run field programmes when appointed." },
+      { role: "Field Finance Officer", desc: "Tracks restricted funds and field budgets." },
     ],
     opportunities: [
       "Agribusiness and food processing contracts",
@@ -842,21 +860,21 @@ export const divisions: Division[] = [
       t: "Lasting health and development outcomes for communities and institutions.",
     },
     summary:
-      "Global sustainability, public health and international development — donor grants, government and county programme contracts, evaluation and consultancy.",
+      "The Global Sustainable Development Hub delivers public health programmes, donor-funded grants, government and county programme contracts, monitoring, evaluation, impact reporting, consultancy and long-term sustainability initiatives under strict grant compliance and ethical research rules.",
     mandate:
-      "To deliver evidence-based public health and sustainability programmes under compliant grant and ethical research rules.",
+      "To deliver evidence-based public health and sustainability programmes under compliant grant management and ethical research standards.",
     objectives: [
       "Deliver donor, government and county programme contracts.",
-      "Maintain grant compliance and ethical evaluation.",
-      "Provide monitoring, evaluation and impact reporting.",
+      "Maintain grant compliance, ethical evaluation and transparent reporting.",
+      "Provide monitoring, evaluation and impact assessment services.",
     ],
-    vision: "Lasting health and development outcomes for communities and institutions.",
-    mission: "To apply evidence and compliant programme delivery to population health and sustainability.",
+    vision: "Lasting health and development outcomes for communities and institutions across Kenya and beyond.",
+    mission: "To apply evidence and compliant programme delivery to population health, environmental sustainability and institutional capacity.",
     tags: ["Public health", "Sustainability", "Donor programmes", "Evaluation"],
     activities: [
-      "Public health programme delivery",
+      "Public health programme design and delivery",
       "County and government programme contracts",
-      "Monitoring, evaluation and impact consultancy",
+      "Monitoring, evaluation, research and impact consultancy",
       "Sustainability and community resilience projects",
     ],
     income: [
@@ -868,10 +886,10 @@ export const divisions: Division[] = [
       {
         group: "Public health, sustainability & development",
         services: [
-          { name: "Donor-funded programmes", desc: "Restricted public health and development projects" },
-          { name: "Government & county contracts", desc: "Public health programme delivery" },
-          { name: "Evaluation and consultancy", desc: "Monitoring, evaluation and impact reporting" },
-          { name: "Sustainability programmes", desc: "Long-term development and community resilience" },
+          { name: "Donor-funded programmes", desc: "Restricted public health and development projects with compliant reporting." },
+          { name: "Government & county contracts", desc: "Public health programme delivery and community interventions." },
+          { name: "Evaluation and consultancy", desc: "Monitoring, evaluation, research and impact reporting." },
+          { name: "Sustainability programmes", desc: "Long-term development, resilience and capacity-building." },
         ],
       },
     ],
@@ -881,9 +899,9 @@ export const divisions: Division[] = [
     partnerships: ["County governments", "Development partners", "Research and evaluation institutions"],
     gallery: getDivisionGallery("sustainable-development"),
     roles: [
-      { role: "Director in charge, Division 10", desc: "Oversees grant finance, donor compliance and evaluation budgets; approves bids and budgets; reports weekly to the Managing Director" },
-      { role: "Programme Leads", desc: "Run public health and development programmes when appointed" },
-      { role: "Grants & Compliance Officer", desc: "Manages restricted funds and donor reporting" },
+      { role: "Director in charge, Division 10", desc: "Oversees grant finance, donor compliance and evaluation budgets; approves bids and budgets; reports weekly to the Managing Director & CEO." },
+      { role: "Programme Leads", desc: "Run public health and development programmes when appointed." },
+      { role: "Grants & Compliance Officer", desc: "Manages restricted funds and donor reporting." },
     ],
     opportunities: [
       "Donor-funded public health programmes",
@@ -897,7 +915,6 @@ export const divisions: Division[] = [
 
 export type Leader = { name: string; role: string; photo: string; note?: string };
 
-// Roles only — no personal names
 export const leadership: Leader[] = [
   {
     name: "Managing Director & CEO (Pillar 11)",
@@ -905,41 +922,13 @@ export const leadership: Leader[] = [
     note: "Each divisional director reports weekly to the Managing Director & CEO on results, safety, licences and money.",
     photo: "",
   },
-  {
-    name: "Founding Partnering Director — Finance",
-    role: "Group Director of Finance · Director in charge of Divisions 9 & 10",
-    photo: "",
-  },
-  {
-    name: "Founding Partnering Director — Projects & Operations",
-    role: "Group Director, Projects, Operations & Administration · Director, Le Grand Finance",
-    photo: "",
-  },
-  {
-    name: "Founding Partnering Director — Creative & Brand",
-    role: "Group Director, Creative Media, Communications & Brand · Director, Le Grand Artemis (including Le Grand Studios)",
-    photo: "",
-  },
-  {
-    name: "Founding Partnering Director — Business & Corporate",
-    role: "Group Director, Business Development & Partnerships · Director, Corporate Wellness & Institute of Medical & Professional Excellence",
-    photo: "",
-  },
-  {
-    name: "Founding Partnering Director — Executive Office & Francophone",
-    role: "Group Director, Executive Office & Brand Coordination · Director, Français Connect Kenya (including Le Petit Café)",
-    photo: "",
-  },
-  {
-    name: "Founding Partnering Director — Health & Technology",
-    role: "Group Director, Technology, Systems & Innovation · Director, Le Grand Healthcare & Aeromedical International",
-    photo: "",
-  },
-  {
-    name: "Founding Partnering Director — Mosaic & Group Operations",
-    role: "Director, Mosaic Networks (including cyber training) · Assistant Group Operations Lead",
-    photo: "",
-  },
+  { name: "Founding Partnering Director — Finance", role: "Group Director of Finance · Director in charge of Divisions 9 & 10", photo: "" },
+  { name: "Founding Partnering Director — Projects & Operations", role: "Group Director, Projects, Operations & Administration · Director, Le Grand Finance", photo: "" },
+  { name: "Founding Partnering Director — Creative & Brand", role: "Group Director, Creative Media, Communications & Brand · Director, Le Grand Artemis (including Le Grand Studios)", photo: "" },
+  { name: "Founding Partnering Director — Business & Corporate", role: "Group Director, Business Development & Partnerships · Director, Corporate Wellness & Institute of Medical & Professional Excellence", photo: "" },
+  { name: "Founding Partnering Director — Executive Office & Francophone", role: "Group Director, Executive Office & Brand Coordination · Director, Français Connect Kenya (including Le Petit Café)", photo: "" },
+  { name: "Founding Partnering Director — Health & Technology", role: "Group Director, Technology, Systems & Innovation · Director, Le Grand Healthcare & Aeromedical International", photo: "" },
+  { name: "Founding Partnering Director — Mosaic & Group Operations", role: "Director, Mosaic Networks (including cyber training) · Assistant Group Operations Lead", photo: "" },
 ];
 
 export const additionalLeadershipRoles = [
@@ -1010,30 +999,31 @@ export const retiredNames = [
 ];
 
 export const siteServices = [
-  { slug: "healthcare-solutions", title: "Healthcare Solutions", color: "#800020", desc: "Outpatient care, home-based nursing, chronic disease care, diagnostics, wound care and telemedicine delivered through Le Grand Healthcare.", divisionSlug: "healthcare" },
-  { slug: "corporate-wellness", title: "Corporate Wellness Solutions", color: "#2E7D4F", desc: "Occupational health retainers, employee medical assessments, wellness programmes, safety audits and first-aid training.", divisionSlug: "corporate-wellness" },
-  { slug: "professional-training", title: "Professional Training & CPD", color: "#1F4E9C", desc: "Accredited clinical, workplace and aviation courses, CPD modules, institutional training contracts and certification.", divisionSlug: "institute" },
-  { slug: "language-culture", title: "Language, Translation & Cultural Exchange", color: "#1F4E9C", desc: "French language training, corporate French, DELF/DALF preparation, translation, interpretation and Le Petit Café events.", divisionSlug: "francais-connect" },
-  { slug: "aeromedical-transfer", title: "Aeromedical & Patient Mobility", color: "#1F4E9C", desc: "International patient transfer coordination, clinical escort services and aviation-hospital partner networks.", divisionSlug: "aeromedical" },
-  { slug: "financial-solutions", title: "Enterprise Finance & Financial Literacy", color: "#C9A227", desc: "Responsible business loans, financial literacy programmes and insurance linkage within regulatory limits.", divisionSlug: "finance" },
-  { slug: "consulting-advisory", title: "Consulting & Advisory", color: "#2E7D4F", desc: "Governance, compliance, project management, procurement and impact evaluation advisory across institutions.", divisionSlug: "mosaic-networks" },
-  { slug: "technology-innovation", title: "Technology, Systems & Digital Innovation", color: "#1F4E9C", desc: "Cybersecurity, cloud systems, business automation, digital learning and data protection compliance.", divisionSlug: "mosaic-networks" },
-  { slug: "sustainable-development-solutions", title: "Sustainable Development & Public Health", color: "#2E7D4F", desc: "Donor-funded public health programmes, county contracts, agribusiness, connectivity and community resilience.", divisionSlug: "sustainable-development" },
+  { slug: "healthcare-solutions", title: "Healthcare Solutions", color: "#800020", desc: "Licensed outpatient and primary care, diagnostics, pharmacy, home-based nursing, chronic disease and wound management, telemedicine and community screening through Le Grand Healthcare.", divisionSlug: "healthcare" },
+  { slug: "corporate-wellness", title: "Corporate Wellness Solutions", color: "#2E7D4F", desc: "Occupational health retainers, employee medical assessments and screenings, multi-month wellness programmes, safety audits and first-aid certification for employers.", divisionSlug: "corporate-wellness" },
+  { slug: "professional-training", title: "Professional Training & CPD", color: "#1F4E9C", desc: "Accredited clinical, workplace and aviation short courses, CPD modules, emergency certification and institutional in-service training contracts through the Institute.", divisionSlug: "institute" },
+  { slug: "language-culture", title: "Language, Translation & Cultural Exchange", color: "#1F4E9C", desc: "French language training from beginner to advanced, corporate French, DELF/DALF preparation, English–French translation, interpretation and Le Petit Café cultural events.", divisionSlug: "francais-connect" },
+  { slug: "aeromedical-transfer", title: "Aeromedical & Patient Mobility", color: "#1F4E9C", desc: "End-to-end international and regional patient transfer coordination, qualified clinical escort services, fitness-to-fly checks and airline-hospital partner networks.", divisionSlug: "aeromedical" },
+  { slug: "financial-solutions", title: "Enterprise Finance & Financial Literacy", color: "#C9A227", desc: "Responsible business loans within regulatory limits, practical financial literacy and business readiness training, and linkage to licensed insurance and finance partners.", divisionSlug: "finance" },
+  { slug: "consulting-advisory", title: "Consulting & Advisory", color: "#2E7D4F", desc: "Governance, compliance, project management, procurement, supplier vetting, cyber awareness and impact evaluation advisory across institutions.", divisionSlug: "mosaic-networks" },
+  { slug: "technology-innovation", title: "Technology, Systems & Digital Innovation", color: "#1F4E9C", desc: "Cybersecurity, cloud systems, business automation, digital learning platforms, digital health support and data protection compliance.", divisionSlug: "mosaic-networks" },
+  { slug: "sustainable-development-solutions", title: "Sustainable Development & Public Health", color: "#2E7D4F", desc: "Donor-funded public health programmes, county and government contracts, agribusiness, community connectivity, evaluation and long-term resilience projects.", divisionSlug: "sustainable-development" },
 ];
 
 export const siteProjects = [
-  { slug: "community-screening-programme", title: "Community Screening Programme", status: "Ongoing", color: "#800020", division: "Le Grand Healthcare", divisionSlug: "healthcare", desc: "Blood pressure, glucose and BMI screening camps with clear referral pathways into licensed care." },
-  { slug: "corporate-french-rollout", title: "Corporate French Rollout", status: "Ongoing", color: "#1F4E9C", division: "Français Connect Kenya", divisionSlug: "francais-connect", desc: "Tailored language contracts for employers, schools and cultural institutions." },
-  { slug: "regional-transfer-network", title: "Regional Aeromedical Transfer Network", status: "Ongoing", color: "#1F4E9C", division: "Le Grand Aeromedical International", divisionSlug: "aeromedical", desc: "Aviation, hospital and assistance company coordination pathways across East Africa." },
-  { slug: "accredited-cpd-catalogue", title: "Accredited CPD Catalogue", status: "Ongoing", color: "#2E7D4F", division: "Le Grand Institute of Medical & Professional Excellence", divisionSlug: "institute", desc: "Structured clinical, workplace and aviation CPD modules with credible assessment." },
-  { slug: "enterprise-readiness-programme", title: "Enterprise Readiness Programme", status: "Planned", color: "#C9A227", division: "Le Grand Finance", divisionSlug: "finance", desc: "Pairing responsible enterprise credit with practical financial literacy." },
-  { slug: "community-connectivity-pilot", title: "Community Connectivity Pilot", status: "Planned", color: "#2E7D4F", division: "Le Grand Regional Humanitarian Action Hub", divisionSlug: "humanitarian-hub", desc: "Expanding community connectivity alongside agribusiness and field programmes." },
+  { slug: "community-screening-programme", title: "Community Screening Programme", status: "Ongoing", color: "#800020", division: "Le Grand Healthcare", divisionSlug: "healthcare", desc: "Blood pressure, glucose and BMI screening camps with clear referral pathways into licensed outpatient and chronic care." },
+  { slug: "corporate-french-rollout", title: "Corporate French Rollout", status: "Ongoing", color: "#1F4E9C", division: "Français Connect Kenya", divisionSlug: "francais-connect", desc: "Tailored French language contracts for employers, schools, universities and cultural institutions with measurable learner progress." },
+  { slug: "regional-transfer-network", title: "Regional Aeromedical Transfer Network", status: "Ongoing", color: "#1F4E9C", division: "Le Grand Aeromedical International", divisionSlug: "aeromedical", desc: "Aviation, hospital and medical assistance company coordination pathways across East Africa." },
+  { slug: "accredited-cpd-catalogue", title: "Accredited CPD Catalogue", status: "Ongoing", color: "#2E7D4F", division: "Le Grand Institute of Medical & Professional Excellence", divisionSlug: "institute", desc: "Structured clinical, workplace and aviation CPD modules with credible assessment and certification." },
+  { slug: "enterprise-readiness-programme", title: "Enterprise Readiness Programme", status: "Planned", color: "#C9A227", division: "Le Grand Finance", divisionSlug: "finance", desc: "Pairing responsible enterprise credit with practical financial literacy and insurance linkage." },
+  { slug: "community-connectivity-pilot", title: "Community Connectivity Pilot", status: "Planned", color: "#2E7D4F", division: "Le Grand Regional Humanitarian Action Hub", divisionSlug: "humanitarian-hub", desc: "Expanding community connectivity alongside agribusiness, poultry and accountable field programmes." },
 ];
 
 export const siteTestimonials = [
-  { name: "Employer Partner", role: "Manufacturing Sector", color: "#2E7D4F", quote: "Clear occupational health screening and practical first-aid training that our staff can actually apply on the floor." },
-  { name: "Institutional Client", role: "Education Sector", color: "#1F4E9C", quote: "Structured French programmes delivered reliably, with clear progress reporting for our learners." },
-  { name: "Community Partner", role: "County Programme", color: "#800020", quote: "Accountable field delivery, ring-fenced funds and transparent reporting throughout the project." },
+  { name: "Employer Partner", role: "Manufacturing Sector", color: "#2E7D4F", quote: "Clear occupational health screening, safety audits and practical first-aid training that our staff can actually apply on the factory floor." },
+  { name: "Institutional Client", role: "Education Sector", color: "#1F4E9C", quote: "Structured French programmes delivered reliably, with clear progress reporting and professional DELF/DALF pathways for our learners." },
+  { name: "Community Partner", role: "County Programme", color: "#800020", quote: "Accountable field delivery, ring-fenced donor funds and transparent reporting throughout our joint public health and community initiatives." },
+  { name: "Corporate Client", role: "Healthcare & Wellness", color: "#1F4E9C", quote: "Responsive home nursing, telemedicine coordination and clear communication for families and corporate staff alike." },
 ];
 
 export const sitePartners = [
@@ -1043,26 +1033,29 @@ export const sitePartners = [
   "County governments",
   "Licensed insurers",
   "Development partners",
+  "Professional & accreditation bodies",
+  "Cultural & performing arts institutions",
 ];
 
 export const siteNews = [
-  { slug: "framework-launch", date: "December 2026", title: "Le Grand MedArt publishes the 2027–2037 framework", excerpt: "Ten divisions and twelve pillars brought under one corporate identity, governance standard and shared-service model.", body: "Le Grand MedArt Ltd has consolidated its operating framework for 2027–2037, aligning ten divisions and the 10-11-12 philosophy under one institutional standard. Each division operates with its own director, accounts and service portfolio while drawing on group shared services for governance, finance, brand, technology and partnerships." },
-  { slug: "aeromedical-partnerships", date: "December 2026", title: "Aeromedical International expands transfer coordination", excerpt: "New aviation, hospital and assistance partnerships strengthen cross-border patient mobility.", body: "Le Grand Aeromedical International is expanding its coordination network with airlines, receiving hospitals and medical assistance companies. Transfers are managed under strict clinical, aviation and patient-safety protocols." },
-  { slug: "francais-connect-intake", date: "December 2026", title: "Français Connect Kenya opens institutional intake", excerpt: "Language contracts and DELF/DALF pathways available for schools, universities and employers.", body: "Français Connect Kenya is welcoming institutional partners for corporate French, school programmes, DELF/DALF exam preparation, translation and Le Petit Café cultural events." },
+  { slug: "framework-launch", date: "December 2026", title: "Le Grand MedArt publishes the 2027–2037 institutional framework", excerpt: "Ten divisions, ten values and twelve pillars brought under one corporate identity, governance standard and shared-service model.", body: "Le Grand MedArt Ltd has consolidated its operating framework for 2027–2037, aligning ten specialist divisions and the 10-11-12 philosophy under one institutional standard. Each division operates with its own director, accounts, compliance registers and service portfolio while drawing on group shared services for strategy, finance, brand, technology and partnerships. The framework sets out clear accountability, ring-fenced donor and public-benefit funds, and weekly reporting to the Managing Director & CEO." },
+  { slug: "aeromedical-partnerships", date: "December 2026", title: "Aeromedical International expands cross-border transfer coordination", excerpt: "New aviation, hospital and medical assistance partnerships strengthen regional patient mobility.", body: "Le Grand Aeromedical International is expanding its coordination network with airlines, receiving hospitals, air ambulance operators and medical assistance companies. Transfers are planned and executed under strict clinical, aviation and patient-safety protocols, with qualified clinical escorts and clear communication with families and insurers." },
+  { slug: "francais-connect-intake", date: "December 2026", title: "Français Connect Kenya opens institutional intake and DELF/DALF pathways", excerpt: "Corporate French, school programmes, translation and Le Petit Café cultural events now open for enrolment.", body: "Français Connect Kenya is welcoming institutional partners for corporate French training, school and university programmes, DELF/DALF exam preparation, translation and interpretation services, and Le Petit Café cultural evenings. Programmes are delivered to recognised academic standards with continuous learner assessment." },
+  { slug: "healthcare-digital-expansion", date: "December 2026", title: "Le Grand Healthcare expands telemedicine and community screening", excerpt: "Remote consultations, electronic records and school health programmes broaden access to preventive care.", body: "Le Grand Healthcare is scaling telemedicine consultations, electronic medical records and community screening camps covering blood pressure, glucose and BMI checks. The division continues to strengthen clinical governance, patient education through The Le Grand Explanation, and referrals into licensed specialist care." },
 ];
 
 export const siteResources = [
-  { title: "Corporate Profile", desc: "Institution overview, ten divisions, governance and service standards." },
-  { title: "Operating Manual 2027–2037", desc: "Ten-year roadmap, twelve pillars, executive roles and institutional standards." },
-  { title: "Policies & Frameworks", desc: "Governance, data protection, safeguarding and financial control policies." },
-  { title: "Annual Impact Summary", desc: "Measurable outcomes, programme milestones and community impact." },
+  { title: "Corporate Profile", desc: "Comprehensive institutional overview covering the ten divisions, leadership structure, governance standards and service portfolios." },
+  { title: "Operating Manual 2027–2037", desc: "Ten-year roadmap, twelve pillars, executive roles, shared services, compliance rules and institutional standards." },
+  { title: "Policies & Frameworks", desc: "Governance, data protection, safeguarding, financial control, procurement and conflict-of-interest frameworks." },
+  { title: "Annual Impact Summary", desc: "Measurable outcomes, programme milestones, community impact and verification reporting across divisions." },
 ];
 
 export const siteFaqs = [
   { q: "How many divisions does LE GRAND MEDART operate?", a: "Ten specialist divisions under Le Grand MedArt Ltd, supported by group shared services and Pillar 12 (Le Grand Global Health Assurance)." },
-  { q: "How do I contact a specific division?", a: "Open the division page under Our Divisions and use the division enquiry form or direct division email." },
+  { q: "How do I contact a specific division?", a: "Open the division page under Our Divisions and use the division enquiry form, or contact us via info@legrandmedart.com or Tel: 188379949." },
   { q: "How does the group handle restricted donor funds?", a: "Restricted grants and public-benefit donations are ring-fenced in separate accounts and never used for commercial activity." },
-  { q: "How can my organisation partner with LE GRAND MEDART?", a: "Use the Contact Us or Partners page to submit a partnership enquiry or request a consultation." },
+  { q: "How can my organisation partner with LE GRAND MEDART?", a: "Use the Contact Us or Partners page to submit a partnership enquiry or request a consultation with the relevant division." },
 ];
 
 export type LegalPage = { slug: string; title: string; summary: string; sections: { heading: string; body: string }[] };
@@ -1073,14 +1066,14 @@ export const legalPages: LegalPage[] = [
   { slug: "cookies", title: "Cookie Policy", summary: "How cookies and similar technologies are used on this website.", sections: [ { heading: "Essential cookies", body: "Basic cookies may be used to ensure site security, navigation stability and core functionality." }, { heading: "Analytics and preferences", body: "Where analytics or preference tools are enabled, they are used to understand site performance and improve user experience." } ] },
   { slug: "data-protection", title: "Data Protection Statement", summary: "Our commitment to lawful, fair and transparent handling of personal data under the Kenya Data Protection Act.", sections: [ { heading: "Lawful processing", body: "We process personal data with lawful basis, informed consent where required, confidentiality safeguards and clear retention periods." }, { heading: "Your rights", body: "Data subjects may request access, correction or clarification of personal information held by LE GRAND MEDART LTD through official contact channels." } ] },
   { slug: "disclaimer", title: "Website Disclaimer", summary: "General information notice regarding website content and regulated service scopes.", sections: [ { heading: "General information", body: "Website content does not replace professional medical advice, legal advice, aviation clearance or individual service agreements." }, { heading: "Service approvals", body: "Regulated activities operate strictly within facility, clinical, financial and aviation approvals and licences." } ] },
-  { slug: "accessibility", title: "Accessibility Statement", summary: "Our aim to make the LE GRAND MEDART website clear, responsive and usable across devices.", sections: [ { heading: "Design standards", body: "We use semantic structure, readable typography, high-contrast colours and responsive layouts across desktop and mobile devices." }, { heading: "Feedback", body: "If you encounter accessibility barriers, please contact info@legrandmedart.com so we can improve the experience." } ] },
-  { slug: "complaints", title: "Complaints & Feedback", summary: "How clients, partners and community members can submit feedback or complaints.", sections: [ { heading: "Submitting feedback", body: "Feedback and complaints may be submitted via our Contact page or by email to info@legrandmedart.com with relevant details." }, { heading: "Handling and follow-up", body: "Each submission is logged, reviewed by the relevant division or group office and addressed with corrective action where needed." } ] },
+  { slug: "accessibility", title: "Accessibility Statement", summary: "Our aim to make the LE GRAND MEDART website clear, responsive and usable across devices.", sections: [ { heading: "Design standards", body: "We use semantic structure, readable typography, high-contrast colours and responsive layouts across desktop and mobile devices." }, { heading: "Feedback", body: "If you encounter accessibility barriers, please contact info@legrandmedart.com or Tel: 188379949 so we can improve the experience." } ] },
+  { slug: "complaints", title: "Complaints & Feedback", summary: "How clients, partners and community members can submit feedback or complaints.", sections: [ { heading: "Submitting feedback", body: "Feedback and complaints may be submitted via our Contact page, by email to info@legrandmedart.com, or by phone on 188379949." }, { heading: "Handling and follow-up", body: "Each submission is logged, reviewed by the relevant division or group office and addressed with corrective action where needed." } ] },
   { slug: "safeguarding", title: "Safeguarding Policy", summary: "Our commitment to protecting children, vulnerable adults and communities across all programmes.", sections: [ { heading: "Zero tolerance", body: "LE GRAND MEDART maintains a zero-tolerance approach to abuse, exploitation, harassment and neglect across all divisions and partner activities." }, { heading: "Reporting and response", body: "Staff, partners and community members are expected to report safeguarding concerns immediately for confidential review and action." } ] },
   { slug: "code-of-conduct", title: "Code of Conduct", summary: "Professional, ethical and respectful conduct expected across all divisions and partner engagements.", sections: [ { heading: "Integrity and professionalism", body: "Directors, staff and representatives act with honesty, accountability, respect, confidentiality and compliance with applicable laws." }, { heading: "Conflicts of interest", body: "Related-party dealings, gifts and conflicts of interest must be declared and recorded transparently." } ] },
   { slug: "sitemap", title: "Global Sitemap", summary: "Directory of the main pages and ten division pages on this website.", sections: [ { heading: "Corporate pages", body: "Home, About Us, Our Divisions, Services & Solutions, Projects & Initiatives, Leadership & Governance, Testimonials, Partners & Collaborations, News & Insights, Careers, Resources & Publications, Contact Us, and Legal & Compliance pages." }, { heading: "Division pages", body: "Le Grand Healthcare, Français Connect Kenya, Le Grand Corporate Wellness, Le Grand Institute of Medical & Professional Excellence, Le Grand Aeromedical International, Mosaic Networks, Le Grand Finance, Le Grand Artemis, Le Grand Regional Humanitarian Action Hub, and Le Grand Global Sustainable Development Hub." } ] },
 ];
 
-// ===== Image helpers for vivid section backgrounds =====
+// ===== Image helpers =====
 export function getAllImages(): GalleryItem[] {
   const out: GalleryItem[] = [];
   const seen = new Set<string>();

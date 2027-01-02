@@ -289,8 +289,8 @@ export default async function DivisionPage({
               Engage {division.name}.
             </h2>
             <p className="lede" style={{ marginTop: 10 }}>
-              Submit your enquiry or application directly through this form. Your
-              message is sent privately to the relevant office.
+              Submit your enquiry or application directly through this form. Your message is
+              delivered privately to the relevant division office.
             </p>
           </div>
 

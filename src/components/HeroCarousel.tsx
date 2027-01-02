@@ -40,8 +40,7 @@ export default function HeroCarousel({
         style={{
           position: "absolute",
           inset: 0,
-          background:
-            "linear-gradient(135deg, #4c1d95 0%, #be185d 50%, #0e7490 100%)",
+          background: "linear-gradient(135deg, #4c1d95 0%, #be185d 50%, #0e7490 100%)",
         }}
       />
     );
@@ -92,7 +91,7 @@ export default function HeroCarousel({
             type="button"
             role="tab"
             aria-selected={i === index}
-            aria-label={`Show slide ${i + 1}`}
+            aria-label={`Show slide ${i + 1}: ${img.caption || ""}`}
             className={`hero-carousel__dot ${i === index ? "is-active" : ""}`}
             onClick={() => go(i)}
           />

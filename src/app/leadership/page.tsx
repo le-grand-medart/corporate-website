@@ -29,9 +29,9 @@ export default function LeadershipPage() {
           <span className="eyebrow">Pillar 11 · Leadership &amp; Governance</span>
           <h1>Board &amp; executive leadership.</h1>
           <p className="lede" style={{ marginTop: 12 }}>
-            LE GRAND MEDART is led by its Managing Director &amp; CEO together with the
-            founding partnering directors overseeing the ten divisions and their
-            branches.
+            LE GRAND MEDART is governed through Pillar 11: the Managing Director &amp; CEO
+            together with the founding partnering directors who oversee the ten divisions,
+            shared services, compliance and institutional performance.
           </p>
         </div>
       </section>
@@ -48,6 +48,12 @@ export default function LeadershipPage() {
           <div className="section-head" style={{ marginTop: 20 }}>
             <span className="eyebrow">Founding Partnering Directors</span>
             <h2 className="h2">Group directors &amp; divisional leadership.</h2>
+            <p className="lede">
+              Each partnering director carries group-wide responsibility in addition to direct
+              oversight of specific divisions, ensuring integration across healthcare, finance,
+              operations, creative media, business development, executive office, technology and
+              Mosaic Networks.
+            </p>
           </div>
 
           <div className="grid grid--2">

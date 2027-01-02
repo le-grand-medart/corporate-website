@@ -29,8 +29,8 @@ export default function NewsPage() {
           <span className="eyebrow">News and Institutional Updates</span>
           <h1>News &amp; Insights.</h1>
           <p className="lede" style={{ marginTop: 12 }}>
-            The official public information platform for institutional developments,
-            division updates, project milestones and public notices.
+            The official public information platform for institutional developments, division
+            announcements, project milestones, corporate achievements and public notices.
           </p>
         </div>
       </section>

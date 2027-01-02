@@ -20,8 +20,8 @@ export default function ResourcesPage() {
           <span className="eyebrow">Resources and Publications</span>
           <h1>Institutional Documents.</h1>
           <p className="lede" style={{ marginTop: 14 }}>
-            Access publicly approved institutional information, publications and
-            knowledge materials.
+            Access publicly approved institutional information, publications and knowledge
+            materials covering our ten divisions, governance standards and service frameworks.
           </p>
         </div>
       </section>

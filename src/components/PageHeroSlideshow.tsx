@@ -18,7 +18,7 @@ export default function PageHeroSlideshow({
         ? pool
         : ["/images/hero/hero-main.jpg"];
 
-  const slides = images.slice(0, 10);
+  const slides = images.slice(0, 16);
   const [index, setIndex] = useState(0);
 
   useEffect(() => {

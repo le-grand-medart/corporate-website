@@ -26,8 +26,9 @@ export default function ProjectsPage() {
           <span className="eyebrow">Our Work in Action</span>
           <h1>Projects &amp; Initiatives.</h1>
           <p className="lede" style={{ marginTop: 12 }}>
-            LE GRAND MEDART translates its mission into practical projects across
-            healthcare, education, enterprise, aviation and community development.
+            LE GRAND MEDART translates its mission into practical projects across healthcare,
+            education, enterprise, aviation, culture and community development. Every project is
+            linked to a responsible division, clear objectives and verified outcomes.
           </p>
         </div>
       </section>

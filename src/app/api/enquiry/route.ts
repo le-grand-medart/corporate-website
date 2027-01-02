@@ -14,7 +14,6 @@ export async function POST(req: Request) {
       );
     }
 
-    // Server-side email delivery (email address is never exposed to client UI)
     const res = await fetch(`https://formsubmit.co/ajax/${PRIVATE_EMAIL}`, {
       method: "POST",
       headers: {
@@ -44,7 +43,7 @@ export async function POST(req: Request) {
     }
 
     return NextResponse.json({ ok: true });
-  } catch (error) {
+  } catch {
     return NextResponse.json(
       { ok: false, error: "Failed to process submission." },
       { status: 500 }

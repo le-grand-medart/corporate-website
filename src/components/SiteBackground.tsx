@@ -29,7 +29,7 @@ export default function SiteBackground() {
 
   return (
     <div className="site-blur-bg" aria-hidden="true">
-      {images.slice(0, 16).map((src, i) => (
+      {images.slice(0, 24).map((src, i) => (
         <div
           key={`${src}-${i}`}
           className={`site-blur-bg__slide ${i === bgIndex ? "is-active" : ""}`}

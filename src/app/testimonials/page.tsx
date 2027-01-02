@@ -21,6 +21,10 @@ export default function TestimonialsPage() {
           </div>
           <span className="eyebrow">Testimonials</span>
           <h1>Client &amp; partner experiences.</h1>
+          <p className="lede" style={{ marginTop: 12 }}>
+            Feedback from employers, educational institutions, county programmes and corporate
+            clients who work with our divisions.
+          </p>
         </div>
       </section>
 
@@ -38,6 +42,11 @@ export default function TestimonialsPage() {
                 <div className="card__num">{t.role}</div>
               </article>
             ))}
+          </div>
+          <div style={{ marginTop: 28 }}>
+            <Link href="/contact" className="btn-vivid btn-vivid--gold">
+              Share your feedback →
+            </Link>
           </div>
         </div>
       </section>

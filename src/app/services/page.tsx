@@ -29,8 +29,8 @@ export default function ServicesPage() {
           <span className="eyebrow">What We Do</span>
           <h1>Our Services &amp; Solutions.</h1>
           <p className="lede" style={{ marginTop: 12 }}>
-            Professional services delivered through our ten specialist divisions —
-            built on quality, reliability, ethical delivery and measurable impact.
+            Professional services delivered through our ten specialist divisions — built on
+            quality, reliability, ethical delivery, regulatory compliance and measurable impact.
           </p>
         </div>
       </section>

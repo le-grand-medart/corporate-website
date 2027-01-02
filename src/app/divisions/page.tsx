@@ -27,9 +27,11 @@ export default function DivisionsPage() {
           <span className="eyebrow">One Institution. Ten Divisions. One Greater Impact.</span>
           <h1>Our Ten Specialist Divisions.</h1>
           <p className="lede" style={{ marginTop: 12 }}>
-            Each division operates with its own director, accounts, service portfolio
-            and performance targets while drawing on group shared services for
-            governance, finance, brand, technology and partnerships.
+            LE GRAND MEDART operates through ten specialised divisions. Each division is led by
+            its own director, keeps its own accounts and compliance registers, delivers a clear
+            service portfolio, and reports weekly to the Managing Director &amp; CEO on results,
+            safety, licences and money — while drawing on group shared services for governance,
+            finance, brand, technology and partnerships.
           </p>
         </div>
       </section>
@@ -66,6 +68,46 @@ export default function DivisionsPage() {
                 </Link>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      <section className="section section--white">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow eyebrow--vivid">How the Group Works</span>
+            <h2 className="h2">Independent specialist divisions with shared standards.</h2>
+            <p className="lede">
+              Our ten divisions cover healthcare, French language and culture, corporate wellness,
+              accredited training, aeromedical coordination, professional networks, enterprise
+              finance, creative arts, humanitarian action and global sustainable development.
+            </p>
+          </div>
+          <div className="grid grid--3">
+            <article className="card card--colorful">
+              <span className="card__num">01 · Specialisation</span>
+              <h3 className="card__title">Dedicated leadership</h3>
+              <p className="card__text">
+                Every division has its own director, operational roles, service standards and
+                performance targets, ensuring focused expertise in every field.
+              </p>
+            </article>
+            <article className="card card--colorful" style={{ borderTopColor: "#2563EB" }}>
+              <span className="card__num">02 · Governance</span>
+              <h3 className="card__title">Shared institutional services</h3>
+              <p className="card__text">
+                Strategy, finance, legal, brand, technology and partnership teams operate as group
+                shared services supporting all ten divisions.
+              </p>
+            </article>
+            <article className="card card--colorful" style={{ borderTopColor: "#10B981" }}>
+              <span className="card__num">03 · Accountability</span>
+              <h3 className="card__title">Ring-fenced funds &amp; transparency</h3>
+              <p className="card__text">
+                Restricted grants and public-benefit donations are held in separate accounts and
+                never used for commercial activity.
+              </p>
+            </article>
           </div>
         </div>
       </section>
